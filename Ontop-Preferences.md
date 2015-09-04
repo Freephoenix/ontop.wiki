@@ -98,3 +98,9 @@ The content of an example configuration file which is set to classic ABox mode i
   * **org.obda.owlreformulationplatform.obtainFromMappings** can be set as <code>true</code> or <code>false</code>. Please look at *"Data Source(s)"* item.
 
   * **STORAGE_LOCATION** can be set as only <code>h2-inmemory</code>. Please look at *"Database location"* item.
+
+### Configure Ontop from command line
+To configure Ontop preferences user can modify <code>QuestDefault.properties</code> file inside the jar file <code>ontop-reformulation-core-vvv.jar</code> (where vvv is the current version of ontop). This jar file is contained in the <code>lib</code> folder of <code>ontop-distribution</code> . <code>QuestDefault.properties</code> can be found inside the jar in the folder <code>/it/unibz/krdb/obda/owlrefplatform/core/</code>. 
+
+For more information about how to change the preferences see the explanation in *Configure Ontop from the Source Code*
+ 
