@@ -289,3 +289,6 @@ OPTIONS
         -u <jdbcUserName>, --username <jdbcUserName>
             user name for the jdbc connection (only for R2RML mapping)
 ```
+
+## Ontop preferences
+See [here](https://github.com/ontop/ontop/wiki/Ontop-Preferences#configure-ontop-from-command-line) how to set other Ontop preferences if necessary.
