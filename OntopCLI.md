@@ -54,7 +54,7 @@ NAME
         ontology
 
 SYNOPSIS
-        ontop query [ {-d | --driver-class} <jdbcUrl> ] [ --disable-reasoning ]
+        ontop query [ {-d | --driver-class} <jdbcDriver> ] [ --disable-reasoning ]
                 [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
                 [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
                 [ {-q | --query} <queryFile> ] [ {-t | --ontology} <ontologyFile> ]
