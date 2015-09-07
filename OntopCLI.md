@@ -61,7 +61,7 @@ SYNOPSIS
                 [ {-u | --username} <jdbcUserName> ]
 
 OPTIONS
-        -d <jdbcUrl>, --driver-class <jdbcUrl>
+        -d <jdbcDriver>, --driver-class <jdbcDriver>
             class name of the jdbc Driver (only for R2RML mapping)
 
         --disable-reasoning
@@ -132,7 +132,7 @@ NAME
         the OWL ontology
 
 SYNOPSIS
-        ontop materialize [ {-d | --driver-class} <jdbcUrl> ]
+        ontop materialize [ {-d | --driver-class} <jdbcDriver> ]
                 [ --disable-reasoning ] [ {-f | --format} <outputFormat> ]
                 [ {-l | --url} <jdbcUrl> ] {-m | --mapping} <mappingFile>
                 [ {-o | --output} <output> ] [ {-p | --password} <jdbcPassword> ]
@@ -140,7 +140,7 @@ SYNOPSIS
                 [ {-u | --username} <jdbcUserName> ]
 
 OPTIONS
-        -d <jdbcUrl>, --driver-class <jdbcUrl>
+        -d <jdbcDriver>, --driver-class <jdbcDriver>
             class name of the jdbc Driver (only for R2RML mapping)
 
         --disable-reasoning
@@ -269,7 +269,7 @@ NAME
 
 SYNOPSIS
         ontop bootstrap [ {-b | --base-uri} <baseURI> ]
-                [ {-d | --driver-class} <jdbcUrl> ] [ {-l | --url} <jdbcUrl> ]
+                [ {-d | --driver-class} <jdbcDriver> ] [ {-l | --url} <jdbcUrl> ]
                 {-m | --mapping} <mappingFile> [ {-p | --password} <jdbcPassword> ]
                 [ {-t | --ontology} <ontologyFile> ]
                 [ {-u | --username} <jdbcUserName> ]
@@ -278,7 +278,7 @@ OPTIONS
         -b <baseURI>, --base-uri <baseURI>
             base uri of the generated mapping
 
-        -d <jdbcUrl>, --driver-class <jdbcUrl>
+        -d <jdbcDriver>, --driver-class <jdbcDriver>
             class name of the jdbc Driver (only for R2RML mapping)
 
         -l <jdbcUrl>, --url <jdbcUrl>
