@@ -180,7 +180,9 @@ OPTIONS
 Example:
 
 ```
-$ ~/opt/ontop-1.15/ontop materialize -l jdbc:h2:tcp://localhost/./../data/books -d org.h2.Driver -m exampleBooks.ttl -u sa -p passowrd  -f turtle -o materializedBooks.ttl
+$ ~/opt/ontop-1.15/ontop materialize -l jdbc:h2:tcp://localhost/./../data/books \
+ -d org.h2.Driver -m exampleBooks.ttl -u sa -p passowrd \
+ -f turtle -o materializedBooks.ttl
 ```
 ## ontop mapping
 
