@@ -1,6 +1,6 @@
 1. Set up a database. You can download a <a href="http://obda.inf.unibz.it/files/h2-ontop-050213.zip">pre-bundled H2 server</a> and run it in your memory (<code>h2.bat</code> file on Windows, and <code>sh h2.sh</code> command from terminal on Linux/Mac). Alternatively, you can install your own database server, create a <code>books</code> database and populate it using the <a href="https://github.com/ontop/ontop/wiki/attachments/BookTutorial/books.sql">SQL script</a>. 
 
-2. <a href="http://ontop.inf.unibz.it/?page_id=11">Download Protege 4.3 bundled with -ontopPro- </a> (you will need to register). Then run Protege 4.3 (<code>run.bat</code> file on Windows, and <code>sh run.sh</code> command from terminal on Linux/Mac). Note that only Java 7 is supported.
+2. <a href="http://ontop.inf.unibz.it/?page_id=11">Download Protege bundled with -ontopPro- </a> (you will need to register). Then run Protege (<code>run.bat</code> file on Windows, and <code>sh run.sh</code> command from terminal on Linux/Mac). Note that Java 7 or later is required.
 
 3. Create and save an ontology (about books): specify a URI, for instance: 
 
