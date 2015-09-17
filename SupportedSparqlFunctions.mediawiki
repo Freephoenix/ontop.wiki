@@ -1,11 +1,11 @@
 == SPARQL 1.1 functions ==
 === Supported SPARQL functions ===
-====Functional Forms:====
+====Functional Forms====
 * bound
 * logical-or
 * logical-and
 * RDFterm-equal
-====Functions on RDF Terms:====
+====Functions on RDF Terms====
 * isIRI
 * isBlank
 * isLiteral
@@ -31,7 +31,7 @@
 * CONCAT
 * REGEX
 * REPLACE
-====Functions on Numerics:====
+====Functions on Numerics====
 * abs
 * round
 * ceil
@@ -47,14 +47,14 @@
 * seconds
 * timezone
 * tz
-====Hash Functions:====
+====Hash Functions====
 * MD5
 * SHA1
 * SHA256
 * SHA384
 * SHA512
 
-=== Unsupported SPARQL functions ===
+===Unsupported SPARQL functions===
 ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''IS NUMERIC'', ''IRI'', 
 ''BNODE'', ''STRDT'', ''langMatches'' and ''tz'' functions are not supported yet .
 Supported hash functions depends on the underlying database.
