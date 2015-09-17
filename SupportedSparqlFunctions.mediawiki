@@ -1,0 +1,61 @@
+== SPARQL functions ==
+=== Supported SPARQL functions ===
+====Functional Forms:====
+* bound
+* logical-or
+* logical-and
+* RDFterm-equal
+====Functions on RDF Terms:====
+* isIRI
+* isBlank
+* isLiteral
+* isNumeric
+* str
+* lang
+* datatype
+* STRDT
+* STRLANG
+* UUID
+* STRUUID
+====Functions on Strings====
+* STRLEN
+* SUBSTR
+* UCASE
+* LCASE
+* STRSTARTS
+* STRENDS
+* CONTAINS
+* STRBEFORE
+* STRAFTER
+* ENCODE_FOR_URI
+* CONCAT
+* REGEX
+* REPLACE
+====Functions on Numerics:====
+* abs
+* round
+* ceil
+* floor
+* RAND
+====Functions on Dates and Times:====
+* now
+* year
+* month
+* day
+* hours
+* minutes
+* seconds
+* timezone
+* tz
+====Hash Functions:====
+* MD5
+* SHA1
+* SHA256
+* SHA384
+* SHA512
+
+=== Unsupported SPARQL functions ===
+''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''IS NUMERIC'', ''IRI'', 
+''BNODE'', ''STRDT'', ''langMatches'' and ''tz'' functions are not supported yet .
+Supported hash functions depends on the underlying database.
+
