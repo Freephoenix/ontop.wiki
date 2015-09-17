@@ -1,4 +1,4 @@
-== SPARQL functions ==
+== SPARQL 1.1 functions ==
 === Supported SPARQL functions ===
 ====Functional Forms:====
 * bound
