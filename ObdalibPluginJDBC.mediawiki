@@ -222,6 +222,19 @@ Examples:
 jdbc:teiid:bookselling@mm://localhost:31000
 </pre>
 
+==== MonetDB ====
+
+The JDBC URL format for the MonetDB driver is as follows, 
+
+<pre>
+jdbc:monetdb://<host>[:<port>]/<database>
+</pre>
+
+Examples:
+<pre>
+jdbc:monetdb://localhost/database
+</pre>
+
 == About the supported databases ==
 
 
