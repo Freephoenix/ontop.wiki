@@ -9,11 +9,9 @@
 * isIRI
 * isBlank
 * isLiteral
-* isNumeric
 * str
 * lang
 * datatype
-* STRDT
 * STRLANG
 * UUID
 * STRUUID
@@ -53,7 +51,7 @@
 * SHA512
 
 ===Unsupported SPARQL functions===
-''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''IS NUMERIC'', ''IRI'', 
+''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', 
 ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and 'SHA384' functions are not supported yet .
 Supported hash, tz and uuid functions  depend on the underlying database.
 
