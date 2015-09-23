@@ -63,6 +63,8 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 ! sql server
 ! postgresql
 ! db2
+! teiid
+! hsqldb
 |-
 | hash functions
 | SHA256
@@ -70,6 +72,8 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 | MD5 and SHA1
 | MD5, SHA256,  SHA1, SHA512
 | MD5
+| none
+| none
 | none
 |-
 | tz
@@ -79,6 +83,8 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 | TZ extraction modified
 | TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
 | no support
+| TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
+| TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
 |-
 | uuid
 | RANDOM_UUID()
@@ -87,4 +93,6 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 | NEWID()
 | use md5 to generate a random uuid
 | no support
+| UUID()
+| UUID()
 |}
