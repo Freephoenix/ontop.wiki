@@ -318,7 +318,6 @@ It is necessary to establish a secure tunnel before connecting Ontop to SAP HANA
 3. Run "neo.sh" script file as demonstrated in below:
 ./neo.sh open-db-tunnel -h <hostname> -u <username> -p <password> -a <account> --id <schema ID>
 Here is an example script for a trial SAP HANA account:
-[[attachments/ObdalibPluginJDBC/secure-tunnel.png]]
 ./neo.sh open-db-tunnel -h hanatrial.ondemand.com -u username -p password -a p1941497147trial --id testinstance
 
 Applying these steps provides us temporary credentials to connect SAP HANA database which is valid for 24 hours. Here is an example output: 
@@ -335,6 +334,4 @@ username	DEV_21NVADM5C2DZXCJ234KH9MPDH
 password	Tu9f8zTBWT2ZKCy
 driverClass     com.sap.db.jdbc.Driver
 </pre>
-
-
 {{TracNotice|{{PAGENAME}}}}
