@@ -313,18 +313,17 @@ Driver: oracle.jdbc.driver.OracleDriver
 
 It is necessary to establish a secure tunnel before connecting Ontop to SAP HANA cloud database. The steps of establishing secure tunnel are as follows:
 
-<pre>
-Download <a href="https://tools.hana.ondemand.com/\#hanatools">SAP HANA Tools</a> folder from "SAP Development Tools for Eclipse" webpage.
-Change the current folder as "saphana/tools" (cd ~/saphana/tools)
-Run "neo.sh" script file as demonstrated in below:
+1. Download <a href="https://tools.hana.ondemand.com/\#hanatools">SAP HANA Tools</a> folder from "SAP Development Tools for Eclipse" webpage.
+2. Change the current folder as "saphana/tools" (cd ~/saphana/tools)
+3. Run "neo.sh" script file as demonstrated in below:
 ./neo.sh open-db-tunnel -h <hostname> -u <username> -p <password> -a <account> --id <schema ID>
 Here is an example script for a trial SAP HANA account:
 [[attachments/ObdalibPluginJDBC/secure-tunnel.png]]
 ./neo.sh open-db-tunnel -h hanatrial.ondemand.com -u username -p password -a p1941497147trial --id testinstance
-</pre>
 
 Applying these steps provides us temporary credentials to connect SAP HANA database which is valid for 24 hours. Here is an example output: 
 
+[[attachments/ObdalibPluginJDBC/secure-tunnel.png]]
 
 After establishing secure connection tunnel, the source declaration of ".obda" file should be updated with new credentials. An example source declaration is illustrated as follows:
 
