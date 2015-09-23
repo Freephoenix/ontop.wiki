@@ -110,6 +110,10 @@ SELECT  ?title  (?fullPrice*?discount) AS ?customerPrice)
 }
 ```
 </ol>
+* '''Hash functions''' in oracle are supported only if DBMS_CRYPTO is enabled by the DBA.
+* '''Hash''', '''timezone''' and '''uiid''' functions are supported based on the database see [[SupportedSparqlFunctions |Supported Sparql Functions]] for more information.
+* Using Oracle '''strBefore''' and '''strAfter''' SPARQL functions return null instead of an empty string when no result has been found.
+
 === Mapping ===
 *'''BNODES''' are not supported in the mapping language.
 *'''Date, time and hexBinary''' are missing from our default mappings from SQL to RDF values.
@@ -143,7 +147,7 @@ source		SELECT DISTINCT se.id AS vid, te.season_nr AS vseason_nr
 			WHERE se.kind_id=2 AND se.id = te.episode_of_id AND te.season_nr IS NOT NULL
 ```
 </ol>
-  
+
 
 === Sesame API and Workbench ===
 * Because the SPARQL Update language is not supported, it is not possible to  '''Update''' and '''Delete''' RDF data triples.
