@@ -82,7 +82,7 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 | no support
 | TZ extraction modified
 | TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
-| no support
+| for version>10 TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
 | TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
 | TIMEZONE_HOUR and TIMEZONE_MINUTE extraction
 |-
