@@ -3,7 +3,7 @@
 __TOC__
 
 === Unreleased ::  Version 1.16.0 ===
-* Add support for SPARQL functions
+* Add support for [[SupportedSparqlFunctions| SPARQL functions ]]
 * Bug Fixes
 ** Handling quotes in target of the mappings .
 ** Allow multiple triples in source in mappings .
