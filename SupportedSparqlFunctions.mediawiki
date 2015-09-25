@@ -58,7 +58,7 @@ One can see the list of available SPARQL functions and their description [here](
 
 ===Dialect Adapters===
 
-In columns corresponding to SQL dialects I list functions I used in implementation that differ from the default behavior (SQL99). To see the actual implementation consult the corresponding [SQL Adapter class]( https://github.com/akinanop/ontop/tree/ad9ac2386c99e92ab215857574e2b149cc91cfbf/reformulation-core/src/main/java/it/unibz/krdb/obda/owlrefplatform/core/queryevaluation).
+In columns corresponding to SQL dialects I list functions I used in implementation that differ from the default behavior (SQL99). 
 
 {| class="wikitable"
 ! SPARQL
