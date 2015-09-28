@@ -60,6 +60,8 @@ One can see the list of available SPARQL functions and their description [http:/
 
 In columns corresponding to SQL dialects, the list of functions  used in implementation that differ from the default behaviour (SQL99). For more information on regex see [[Regex SPARQL filter]].
 
+====String
+
 {| class="wikitable"
 ! SPARQL
 ! SQL99/H2
@@ -168,7 +170,7 @@ LENGTH()
 ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported yet .
 
 ====Differences based on the underlying database====
-Functions on strings and hash functions are implemented differently in various SQL dialects. We report here the current implementation.
+Functions on strings and hash functions are implemented differently in various SQL dialects. We report here the current implementation. Most dialects support just one hash algorithm, so the default behavior is to throw an error.
 Supported hash, tz and uuid functions  depend on the underlying database.
 
 {| class="wikitable"
