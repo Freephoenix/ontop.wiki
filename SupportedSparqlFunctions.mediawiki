@@ -167,7 +167,7 @@ LENGTH()
 ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', 
 ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported yet .
 
-===Differences based on the underlying database===
+====Differences based on the underlying database====
 Functions on strings and hash functions are implemented differently in various SQL dialects. We report here the current implementation.
 Supported hash, tz and uuid functions  depend on the underlying database.
 
