@@ -71,7 +71,7 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 ! Oracle
 ! Db2
 ! Teiid
-! HsqlSB
+! HsqlDB
 |-
 | STRLEN()
 | LENGTH()
@@ -165,6 +165,81 @@ LENGTH()
 | INSTR()
 |}
 
+====Date and Time functions ====
+
+{| class="wikitable"
+! SPARQL
+! SQL99/MySQL/H2
+! PostgreSQL
+! SQL Server
+! Oracle
+! Db2
+! Teiid
+! HsqlDB
+|-
+| NOW
+| CURRENT_TIMESTAMP()
+| NOW()
+| CURRENT_TIMESTAMP
+| CURRENT_TIMESTAMP
+| CURRENT TIMESTAMP
+| NOW()
+| SQL99
+|-
+| YEAR
+| EXTRACT(YEAR FROM...)
+| SQL99
+| YEAR(...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| MONTH
+| EXTRACT(MONTH FROM ...)
+| SQL99
+| MONTH(...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| DAY
+| EXTRACT(DAY FROM ...)
+| SQL99
+| DAY(...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| HOURS
+| EXTRACT(HOUR FROM ...)
+| SQL99
+| DATEPART(HOUR, ...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| MINUTES
+| EXTRACT(MINUTE FROM ...)
+| SQL99
+| DATEPART(MINUTE, ...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| SECONDS
+| EXTRACT(SECOND FROM ...)
+| SQL99
+| DATEPART(SECOND, ...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|}
 ===Unsupported SPARQL functions===
 ''IF'', ''COALESCE'', ''EXISTS'', ''NOT EXISTS'', ''IN'', ''NOT IN'', ''sameTerm'', ''ISNUMERIC'', ''IRI'', 
 ''BNODE'', ''STRDT'', ''langMatches'' , ''timezone'' and ''SHA384'' functions are not supported yet .
