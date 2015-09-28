@@ -3,7 +3,7 @@ Thanks to Nika Pona for the first implementation of the SPARQL functions.
 The implementation involved extending classes for Datalog translation and SQL generation. 
 
 === Supported SPARQL functions ===
-One can see the list of available SPARQL functions and their description [here](http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps). Below we list the supported functions  and provide some table summarizing the differences within various SQL dialects.
+One can see the list of available SPARQL functions and their description [http://www.w3.org/TR/2013/REC-sparql11-query-20130321/#SparqlOps here]. Below we list the supported functions  and provide some table summarizing the differences within various SQL dialects.
 
 ====Functional Forms====
 * bound
@@ -58,85 +58,123 @@ One can see the list of available SPARQL functions and their description [here](
 
 ===Dialect Adapters===
 
-In columns corresponding to SQL dialects I list functions I used in implementation that differ from the default behavior (SQL99). 
+In columns corresponding to SQL dialects, the list of functions  used in implementation that differ from the default behaviour (SQL99). For more information on regex see [[Regex SPARQL filter]].
 
 {| class="wikitable"
 ! SPARQL
-! SQL99/SQLServer
+! SQL99/H2
 ! MySQL
-! H2
+! SQL Server
 ! PostgreSQL
-! 
+! Oracle
 |-
 | STRLEN()
 | LENGTH()
 | CHAR_LENGTH()
+| LEN()
 | SQL99
-| CHAR_LENGTH()
-| 
+| SQL99
 |-
 | SUBSTR()
 | SUBSTR()
 | SQL99
 | SQL99
 | SUBSTRING(... FROM ... FOR)
-| 
+| SQL99
 |-
 | UCASE(), LCASE()
 | UPPER(), LOWER()
 | SQL99
 | SQL99
 | SQL99
-| 
+| SQL99
 |-
 | STRBEFORE()
 | LEFT(),CHARINDEX()
-| INSTR()
-| SQL99
+| LET(), INSTR()
+| LEFT(), CHARINDEX()
 | POSITION()
-| 
+| SUBSTR(),INSTR()
 |-
 | STRAFTER()
-| REGEX_REPLACE()
-| N/A
-| SQL99
-| SQL99
-| 
+| SUBSTRING(), CHARINDEX(), LENGTH()
+| SUBSTRING(), INSTR(), LENGTH()
+| SUBSTRING(), CHARINDEX(), LEN()
+| SUBSTRING(), POSITION(), LENGTH()
+| SUBSTR(), INSTR(), LENGTH()
 |-
 | ENCODE_FOR_URI()
 | REPLACE()
 | SQL99
 | SQL99
 | SQL99
-| 
-|-
-| UUID()
-| UUID()
-| N/A
-| RANDOM_UUID()
 | SQL99
-| 
 |-
 | STRENDS()
 | CHARINDEX(),LENGTH()
 | CHAR_LENGTH(),INSTR()
-| SQL99
-| CHAR_LENGTH(), POSITION()
-| 
+| RIGHT(), LEN()
+| LENGTH(), POSITION()
+| SUBSTR(),
+LENGTH()
 |-
 | STRSTARTS()
-| RIGHT(),LENGTH()
+| RIGHT(), LENGTH()
 | CHAR_LENGTH(),RIGHT()
 | SQL99
-| CHAR_LENGTH()
-| 
+| LEFT(), LENGTH()
+| SUBSTR(), LENGTH()
 |-
 | CONTAINS()
 | CHARINDEX()
 | INSTR()
 | SQL99
-| 
-| 
+| POSITION()
+| INSTR()
+|}
+
+====Date and Time functions ====
+
+{| class="wikitable"
+! SPARQL
+! SQL99/MySQL/H2
+! PostgreSQL
+! SQL Server
+|-
+| NOW
+| CURRENT_TIMESTAMP()
+| NOW()
+| CURRENT_TIMESTAMP
+|-
+| YEAR
+| EXTRACT(YEAR FROM...)
+| SQL99
+| YEAR(...)
+|-
+| MONTH
+| EXTRACT(MONTH FROM ...)
+| SQL99
+| MONTH(...)
+|-
+| DAY
+| EXTRACT(DAY FROM ...)
+| SQL99
+| DAY(...)
+|-
+| HOURS
+| EXTRACT(HOUR FROM ...)
+| SQL99
+| DATEPART(HOUR, ...)
+|-
+| MINUTES
+| EXTRACT(MINUTE FROM ...)
+| SQL99
+| DATEPART(MINUTE, ...)
+|-
+| SECONDS
+| EXTRACT(SECOND FROM ...)
+| SQL99
+| DATEPART(SECOND, ...)
 |}
 
 ===Unsupported SPARQL functions===
@@ -192,21 +230,20 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 ===Implementation Details===
 SPARQL functions on Strings, Numerics, Date , Time and Hash functions are called in  SparqlAlgebraToDatalogTranslator class. I  following classes are involved:
 
-`OBDAVocabulary.java` |
-`OBDADataFactory.java`|
-`OBDADataFactoryImpl.java`|
-`SparqAlgebraToDatalogTranslator.java` |
-`SQLGenerator.java`
+''OBDAVocabulary.java'' |
+''OBDADataFactory.java''|
+''OBDADataFactoryImpl.java''|
+''SparqAlgebraToDatalogTranslator.java'' |
+''SQLGenerator.java''
 
 Since functions behave differently in some dialects, I had to change the dialect adapter classes as well:
 
-`SQLDialectAdapter.java` |
-`SQL99DialectAdapter.java` |
-`H2SQlDialectAdapter.java` |
-`PostgreSQLDialectAdapter.java` |
-`MySQLDialectAdapter.java` |
-`TeiidSQLDialectAdapter.java` |
-`DB2SQLDialectAdapter.java` |
-`SQLServerDialectAdapter.java` |
-`HSQLDBDialectAdapter.java`
-
+''SQLDialectAdapter.java'' |
+''SQL99DialectAdapter.java'' |
+''H2SQlDialectAdapter.java'' |
+''PostgreSQLDialectAdapter.java'' |
+''MySQLDialectAdapter.java'' |
+''TeiidSQLDialectAdapter.java'' |
+''DB2SQLDialectAdapter.java'' |
+''SQLServerDialectAdapter.java'' |
+''HSQLDBDialectAdapter.java''
