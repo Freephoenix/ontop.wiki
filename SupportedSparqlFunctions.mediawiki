@@ -60,7 +60,7 @@ One can see the list of available SPARQL functions and their description [http:/
 
 In columns corresponding to SQL dialects, the list of functions  used in implementation that differ from the default behaviour (SQL99). For more information on regex see [[Regex SPARQL filter]].
 
-====String
+====String functions====
 
 {| class="wikitable"
 ! SPARQL
@@ -163,6 +163,60 @@ LENGTH()
 | LOCATE()
 | LOCATE()
 | INSTR()
+|}
+
+==== Numeric functions====
+
+Numeric functions are almost uniform across SQL dialects.
+
+{| class="wikitable"
+! SPARQL
+! SQL99/H2/MySQL/Db2
+! SQL Server
+! PostgreSQL
+! Oracle
+! Teiid
+! HsqlSB
+|-
+| ABS
+| ABS(...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| ROUND
+| ROUND(...)
+| ROUND(... , 0)
+| SQL99
+| SQL99
+| ROUND(... , 0)
+| ROUND(..., 0)
+|-
+| CEIL
+| CEIL(...)
+| CEILING(...)
+| SQL99
+| SQL99
+| CEILING(...)
+| SQL99
+|-
+| FLOOR
+| FLOOR(...)
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+| SQL99
+|-
+| RAND
+| RAND()
+| SQL99
+| RANDOM()
+| dbms_random.random
+| SQL99
+| SUBSTR(), LOCATE(), LENGTH()
 |}
 
 ====Date and Time functions ====
