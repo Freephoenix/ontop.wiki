@@ -67,11 +67,17 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 ! SQL Server
 ! PostgreSQL
 ! Oracle
+! Db2
+! Teiid
+! HsqlSB
 |-
 | STRLEN()
 | LENGTH()
 | CHAR_LENGTH()
 | LEN()
+| SQL99
+| SQL99
+| SQL99
 | SQL99
 | SQL99
 |-
@@ -81,6 +87,9 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 | SQL99
 | SUBSTRING(... FROM ... FOR)
 | SQL99
+| SQL99
+| SQL99
+| SQL99
 |-
 | UCASE(), LCASE()
 | UPPER(), LOWER()
@@ -88,20 +97,29 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 | SQL99
 | SQL99
 | SQL99
+| SQL99
+| UCASE(), LCASE()
+| SQL99
 |-
 | STRBEFORE()
 | LEFT(),CHARINDEX()
-| LET(), INSTR()
+| LEFT(), INSTR()
 | LEFT(), CHARINDEX()
 | POSITION()
 | SUBSTR(),INSTR()
+| LEFT(), LOCATE()
+| LEFT(), LOCATE()
+| LEFT(), INSTR()
 |-
 | STRAFTER()
 | SUBSTRING(), CHARINDEX(), LENGTH()
-| SUBSTRING(), INSTR(), LENGTH()
+| SUBSTRING(), LOCATE(), LENGTH()
 | SUBSTRING(), CHARINDEX(), LEN()
 | SUBSTRING(), POSITION(), LENGTH()
 | SUBSTR(), INSTR(), LENGTH()
+| SUBSTR(), LOCATE(), LENGTH()
+| SUBSTRING(), LOCATE(), LENGTH()
+| SUBSTR(), LOCATE(), LENGTH()
 |-
 | ENCODE_FOR_URI()
 | REPLACE()
@@ -109,6 +127,9 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 | SQL99
 | SQL99
 | SQL99
+| SQL99
+| SQL99
+| 
 |-
 | STRENDS()
 | CHARINDEX(),LENGTH()
@@ -117,13 +138,19 @@ In columns corresponding to SQL dialects, the list of functions  used in impleme
 | LENGTH(), POSITION()
 | SUBSTR(),
 LENGTH()
+| SQL99
+| RIGHT(), CHAR_LENGTH()
+| RIGHT(), CHAR_LENGTH()
 |-
 | STRSTARTS()
 | RIGHT(), LENGTH()
 | CHAR_LENGTH(),RIGHT()
-| SQL99
+| LEFT(), LEN()
 | LEFT(), LENGTH()
 | SUBSTR(), LENGTH()
+| LEFT(), LENGTH()
+| SUBSTRING(), CHAR_LENGTH()
+| SUBSTRING(), CHAR_LENGTH()
 |-
 | CONTAINS()
 | CHARINDEX()
@@ -131,50 +158,9 @@ LENGTH()
 | SQL99
 | POSITION()
 | INSTR()
-|}
-
-====Date and Time functions ====
-
-{| class="wikitable"
-! SPARQL
-! SQL99/MySQL/H2
-! PostgreSQL
-! SQL Server
-|-
-| NOW
-| CURRENT_TIMESTAMP()
-| NOW()
-| CURRENT_TIMESTAMP
-|-
-| YEAR
-| EXTRACT(YEAR FROM...)
-| SQL99
-| YEAR(...)
-|-
-| MONTH
-| EXTRACT(MONTH FROM ...)
-| SQL99
-| MONTH(...)
-|-
-| DAY
-| EXTRACT(DAY FROM ...)
-| SQL99
-| DAY(...)
-|-
-| HOURS
-| EXTRACT(HOUR FROM ...)
-| SQL99
-| DATEPART(HOUR, ...)
-|-
-| MINUTES
-| EXTRACT(MINUTE FROM ...)
-| SQL99
-| DATEPART(MINUTE, ...)
-|-
-| SECONDS
-| EXTRACT(SECOND FROM ...)
-| SQL99
-| DATEPART(SECOND, ...)
+| LOCATE()
+| LOCATE()
+| INSTR()
 |}
 
 ===Unsupported SPARQL functions===
@@ -228,7 +214,7 @@ Supported hash, tz and uuid functions  depend on the underlying database.
 |}
 
 ===Implementation Details===
-SPARQL functions on Strings, Numerics, Date , Time and Hash functions are called in  SparqlAlgebraToDatalogTranslator class. I  following classes are involved:
+SPARQL functions on Strings, Numerics, Date , Time and Hash functions are called in  SparqlAlgebraToDatalogTranslator class. The  following classes are involved:
 
 ''OBDAVocabulary.java'' |
 ''OBDADataFactory.java''|
@@ -236,7 +222,7 @@ SPARQL functions on Strings, Numerics, Date , Time and Hash functions are called
 ''SparqAlgebraToDatalogTranslator.java'' |
 ''SQLGenerator.java''
 
-Since functions behave differently in some dialects, I had to change the dialect adapter classes as well:
+Since functions behave differently in some dialects, the dialect adapter classes have been changed as well:
 
 ''SQLDialectAdapter.java'' |
 ''SQL99DialectAdapter.java'' |
