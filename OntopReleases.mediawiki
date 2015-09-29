@@ -16,7 +16,7 @@ __TOC__
 * Better support for SPARQL BIND
 * Support for SPARQL Concat and Replace
 * Support for SQL Concat and Replace (in the mappings)
-* Support for xsd:dateTimeStap
+* Support for xsd:dateTimeStamp
 * Improved Optimization techniques (Contribution by Roman Konchakov)
 * Implementation of Autoclosable interface for core classes in the API to support `try with resource`. 
 * Create a sub-query when SELECT DISTINCT is used in the mappings.
