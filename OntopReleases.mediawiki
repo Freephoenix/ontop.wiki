@@ -8,8 +8,8 @@ __TOC__
 * Add support for [[ObdalibPluginJDBC | SAP HANA]] cloud RDBMS
 * Bug Fixes
 ** Handling quotes in where clause of SQL query in mappings .
-** Allow multiple subject in  mappings target .
-** Support datetime using jtds driver
+** Allow multiple subjects in mappings target .
+** return correct value from datetime columns using jtds driver
 
 === May 13, 2015 ::  Version 1.15.0 ===
 
