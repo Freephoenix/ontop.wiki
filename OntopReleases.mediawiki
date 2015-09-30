@@ -3,7 +3,7 @@
 __TOC__
 
 === Unreleased ::  Version 1.16.0 ===
-* Support for [[SparqlFunctions| numeric and string SPARQL functions ]]
+* Support for [[OntopSPARQLFunctions| SPARQL functions ]]
 * Support for  column oriented RDBMS [[ObdalibPluginJDBC | MonetDB]]
 * Support for  cloud RDBMS [[ObdalibPluginJDBC | SAP HANA]]
 * Bug Fixes
