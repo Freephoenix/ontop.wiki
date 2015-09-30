@@ -7,8 +7,9 @@ __TOC__
 * Add support for [[ObdalibPluginJDBC | MonetDB]] column oriented RDBMS
 * Add support for [[ObdalibPluginJDBC | SAP HANA]] cloud RDBMS
 * Bug Fixes
-** Handling quotes in target of the mappings .
-** Allow multiple triples in source in mappings .
+** Handling quotes in where clause of SQL query in mappings .
+** Allow multiple subject in  mappings target .
+** Support datetime using jtds driver
 
 === May 13, 2015 ::  Version 1.15.0 ===
 
