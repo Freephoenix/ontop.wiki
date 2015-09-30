@@ -4,8 +4,8 @@ __TOC__
 
 === Unreleased ::  Version 1.16.0 ===
 * Add support for [[SupportedSparqlFunctions| SPARQL functions ]]
-* Add support for [[ObdalibPluginJDBC | MonetDB column oriented RDBMS]]
-* Add support for [[ObdalibPluginJDBC | SAP HANA cloud RDBMS]]
+* Add support for [[ObdalibPluginJDBC | MonetDB]] column oriented RDBMS
+* Add support for [[ObdalibPluginJDBC | SAP HANA]] cloud RDBMS
 * Bug Fixes
 ** Handling quotes in target of the mappings .
 ** Allow multiple triples in source in mappings .
