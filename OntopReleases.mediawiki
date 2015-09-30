@@ -3,12 +3,12 @@
 __TOC__
 
 === Unreleased ::  Version 1.16.0 ===
-* Add support for [[SupportedSparqlFunctions| SPARQL functions ]]
-* Add support for [[ObdalibPluginJDBC | MonetDB]] column oriented RDBMS
-* Add support for [[ObdalibPluginJDBC | SAP HANA]] cloud RDBMS
+* Support for [[SparqlFunctions| numeric and string SPARQL functions ]]
+* Support for  column oriented RDBMS [[ObdalibPluginJDBC | MonetDB]]
+* Support for  cloud RDBMS [[ObdalibPluginJDBC | SAP HANA]]
 * Bug Fixes
-** Handling quotes in where clause of SQL query in mappings .
-** Allow multiple subjects in mappings target .
+** Handling quotes in the WHERE clause of SQL query in mappings .
+** Allow multiple subjects in the target of mapping of Ontop native syntax.
 ** return correct value from datetime columns using jtds driver
 
 === May 13, 2015 ::  Version 1.15.0 ===
