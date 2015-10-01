@@ -6,6 +6,8 @@ __TOC__
 * Support for [[OntopSPARQLFunctions| SPARQL functions ]]
 * Support for  column oriented RDBMS [[ObdalibPluginJDBC | MonetDB]]
 * Support for  cloud RDBMS [[ObdalibPluginJDBC | SAP HANA]]
+* New Optimization technique: [[Implicit-database-constraints | Implicit-database-constraints]]
+* New Optimization technique: [[Exact-Mappings | Exact-Mappings]]
 * Bug Fixes
 ** Handling quotes in the WHERE clause of SQL query in mappings .
 ** Allow multiple subjects in the target of mapping of Ontop native syntax.
