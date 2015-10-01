@@ -8,7 +8,7 @@ The Quest v1.9 supports SPARQL 1.0, with some limitations when using RDFS or OWL
 
 See [[Regex SPARQL filter]] to see how REGEX is handled from v1.11 .
 
-See the list of [[SparqlFunctions | supported SPARQL functions]] since v1.16 .
+See the list of [[OntopSparqlFunctions | supported SPARQL functions]] since v1.16 .
 
 
 
