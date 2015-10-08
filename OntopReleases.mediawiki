@@ -11,7 +11,8 @@ __TOC__
 * Bug Fixes
 ** Handling quotes in the WHERE clause of SQL query in mappings .
 ** Allow multiple subjects in the target of mapping of Ontop native syntax.
-** return correct value from datetime columns using jtds driver
+** Return correct value from datetime columns using jtds driver
+** Modify the translation of limit with order by in oracle database
 
 === May 13, 2015 ::  Version 1.15.0 ===
 
