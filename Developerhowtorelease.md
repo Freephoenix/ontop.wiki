@@ -42,14 +42,19 @@ $ ./build-release.sh
 
 ### Release
 
-* Upload the files to the Bolzano webDAV server
+* Deploy the packages to SourceForge.
+
+```console
+$ sftp user,ontop4obda@frs.sourceforge.net
+$ cd /home/pfs/project/o/on/ontop4obda
+``` 
 
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
 
 * Update the document of wiki and ontop website
 
-* Send release emails to several maillists
+* Send release emails to several mail lists
 
 ### Prepare for next development iteration
 
