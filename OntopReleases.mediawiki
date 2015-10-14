@@ -13,6 +13,7 @@ __TOC__
 ** Allow multiple subjects in the target of mapping of Ontop native syntax.
 ** Return correct value from datetime columns using jtds driver
 ** Fix the translation of LIMIT with ORDER BY in oracle database
+** Fix a bug in MetaMappingExpander
 
 === May 13, 2015 ::  Version 1.15.0 ===
 
