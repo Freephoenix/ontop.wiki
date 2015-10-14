@@ -1,6 +1,6 @@
 __TOC__
 
-Current version [http://ontop.inf.unibz.it/?page_id=11 v1.15] ([[OntopReleases|Releases and Changelog]]). 
+Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16] ([[OntopReleases|Releases and Changelog]]). 
 
 * You can *Search this Wiki* by first installing a [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 
