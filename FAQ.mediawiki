@@ -35,6 +35,7 @@ We recommend to Start following an easy example:
 See this [[ObdalibOntoproPlugin| page]].
 
 ==== Why Sesame Workbench refuse to delete some repositories? ====
+
 For deleting metadata about a repository, the Sesame Workbench should be able to create an instance of this repository. However, if the repository configuration is invalid (due to, for instance to bad mapping and ontology files), such an instance cannot be created.
 To avoid this situation, the configuration is validated in depth when a new repository is added to the Workbench. However, if the mapping and ontology files are changed afterwards, we offer no protection. Fortunately, there is
 [[ObdalibIssues#Sesame_API_and_Workbench| some easy workarounds]].
