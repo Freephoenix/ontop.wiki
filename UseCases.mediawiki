@@ -16,3 +16,7 @@ __TOC__
 * [http://optique.project.ifi.uio.no/ Optique]: Scalable end-user access to Big Data
 * [http://www.inf.unibz.it/tones/ Tones]
 * [http://www.roman-ep.net/ EPNet (Production and Distribution of Food during the Roman Empire: Economic and Political Dynamics)]: is using Ontop to ease the access of scholars to historical and cultural data.
+
+= External Code Contributors =
+* [http://complexible.com/ Complexible Inc.]: Dr. Evren Srin.
+* [http://www.research.ibm.com/labs/watson/index.shtml IBM T.J. Watson Research Center, Yorktown Heights, NY. USA]: [http://www.rodriguez-muro.com/home/ Dr. Mariano Rodriguez-Muro]
