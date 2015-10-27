@@ -2,6 +2,13 @@
 
 __TOC__
 
+=== Next ::  Version 1.16.5 ===
+
+*
+* Bug Fixes
+** 
+
+
 === October 14, 2015 ::  Version 1.16.0 ===
 * Support for [[OntopSPARQLFunctions| SPARQL functions ]]
 * Support for  column oriented RDBMS [[ObdalibPluginJDBC | MonetDB]]
