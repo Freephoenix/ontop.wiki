@@ -10,6 +10,7 @@ __TOC__
 = Industry =
 * [http://www.nuance.com/index.htm Nuance]: Developing a semi-automatic matching approach which recommends new and modified data-integration rules to the user. 
 * [https://www.scch.at/en/ Software Competence Center Hagenberg, Austria]: is using Ontop in ACEPROM, a joint project with industrial partners aiming to achieve an automatic matching of job offers and job applicant's profiles. 
+* [https://www.research.ibm.com/labs/ireland/ IBM Research, Ireland]. Using Ontop for data access linking and integration. [http://iswc2015.semanticweb.org/sites/iswc2015.semanticweb.org/files/93670159.pdf ISWC15 paper]
 
 = European Projects =
 * [http://optique.project.ifi.uio.no/ Optique]: Scalable end-user access to Big Data
