@@ -18,5 +18,5 @@ __TOC__
 * [http://www.roman-ep.net/ EPNet (Production and Distribution of Food during the Roman Empire: Economic and Political Dynamics)]: is using Ontop to ease the access of scholars to historical and cultural data.
 
 = External Code Contributors =
-* [http://complexible.com/ Complexible Inc.]: Dr. Evren Srin.
+* [http://complexible.com/ Complexible Inc.]: Dr. Evren Sirin.
 * [http://www.research.ibm.com/labs/watson/index.shtml IBM T.J. Watson Research Center, USA]: [http://www.rodriguez-muro.com/home/ Dr. Mariano Rodriguez-Muro]
