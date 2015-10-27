@@ -19,4 +19,4 @@ __TOC__
 
 = External Code Contributors =
 * [http://complexible.com/ Complexible Inc.]: Dr. Evren Srin.
-* [http://www.research.ibm.com/labs/watson/index.shtml IBM T.J. Watson Research Center, Yorktown Heights, NY. USA]: [http://www.rodriguez-muro.com/home/ Dr. Mariano Rodriguez-Muro]
+* [http://www.research.ibm.com/labs/watson/index.shtml IBM T.J. Watson Research Center, USA]: [http://www.rodriguez-muro.com/home/ Dr. Mariano Rodriguez-Muro]
