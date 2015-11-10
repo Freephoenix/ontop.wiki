@@ -17,7 +17,7 @@ Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_
 $ cd ontop
 $ mvn install -DskipTests
 ```
-3. Be sure to set the JAVA_HOME environment variable. For Mac:
+3. Make sure that the JAVA_HOME environment variable is set. For Mac:
 ```console
 $ vim .bash_profile 
 Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
