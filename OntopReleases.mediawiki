@@ -2,11 +2,10 @@
 
 __TOC__
 
-=== Next ::  Version 1.16.5 ===
+=== November 16, 2015 ::  Version 1.16.1 ===
 
-*
-* Bug Fixes
-** 
+* Optimizations exploiting foreign key constraints over multiple columns
+* Improvement in the RDB2RDF compliance test (contributed by Evren Srin)
 
 
 === October 14, 2015 ::  Version 1.16.0 ===
