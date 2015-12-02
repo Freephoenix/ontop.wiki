@@ -158,13 +158,13 @@ becomes simply
 *Bug fix: Issue in exception handling during index creation in semantic index test.
 *Bug fix: Issue in SQL parser that it doesn't capture the scope within parentheses in the WHERE clause.
 *Remove table and column identifier quotes in the SQL target query string so that the parser can parse properly. For example:
-  <pre>
+<pre>
   SELECT "Student"."sid" from "Student"
-  </pre>
-  will become:
-  <pre>
-  SELECT Student.sid from Student)
-  </pre>
+</pre>
+will become:
+<pre>
+  SELECT Student.sid from Student
+</pre>
 *New semantic index implementation with integer references for URIs for faster query answering (faster joins on integers instead of strings)
 
 '''Ontop source code'''
