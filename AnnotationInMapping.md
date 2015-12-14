@@ -1,4 +1,4 @@
-# Support of Annotation in mappings
+## Support of Annotation properties in mappings
 
 Annotation properties can be used in mappings. They are considered as data property and no reasoning is supported.
 The value of an annotation property with iri can be written as 
