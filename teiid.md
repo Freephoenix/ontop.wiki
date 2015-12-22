@@ -8,26 +8,29 @@ According to its website, http://teiid.jboss.org/,
 Teiid can thus be used to federate heterogeneous RDBMS behind one JDBC interface. This is its most common usage with Ontop.
 
 
-To install it, in August 2014, you need to download the following components:
-  - *Application server:* JBOSS EAP 6.1 (latest versions 6.2+ are NOT yet SUPPORTED). http://www.jboss.org/products/eap/download/ (you may need to register as a developer before downloading it).
-  - *Teiid library:* Teiid runtime http://teiid.jboss.org/downloads/ (the latest stable 8.8.1 works fine).
-  - *IDE*: Eclipse Kepler (no repository for Luna yet) http://www.eclipse.org/kepler/
-  - Java 1.6
+To install it, in December 2015, you need to download the following components:
+  - *Application server:* JBOSS EAP 6.4 http://www.jboss.org/products/eap/download/ (you may need to register as a developer before downloading it).
+  - *Teiid library:* Teiid runtime http://teiid.jboss.org/downloads/ (8.11).
+  - Teiid Designer: 9.2.0 
+  - *IDE*: Eclipse Luna
+  - Java 1.8
+
+Many thanks to Rebeca Barros for sharing this latest config!
 
 Step 1: Install the Teiid designer
 -----------------------------------
- - Open Eclipse Kepler
+ - Open Eclipse
  - Go to *Help/Install new software...*
- - Add this repository http://download.jboss.org/jbosstools/updates/release/kepler/integration-stack/
+ - Add this repository http://download.jboss.org/jbosstools/updates/release/luna/integration-stack/
  - Install *JBoss Data Virtualization Development* packages
 
 
 Step 2: Set up the JBoss application server with Teiid support
 ---------------------------------------------------------------
 
- - Download and unzip JBoss EAP 6.1
- - Download and unzip the Teiid runtime (e.g. 8.8.1)
- - Copy all the files at the root of the Teiid repository into the directory *jboss-eap-6.1*: `cp -R YOUR_TEIID_DIR/* YOUR_JBOSS_DIR/ `
+ - Download and unzip JBoss EAP
+ - Download and unzip the Teiid runtime
+ - Copy all the files at the root of the Teiid repository into the directory *jboss-eap-6.4*: `cp -R YOUR_TEIID_DIR/* YOUR_JBOSS_DIR/ `
  - Create an admin user: `$YOUR_JBOSS_DIR/bin/add-user.sh`
     - Type: management user
     - Realm: ManagementRealm
@@ -101,68 +104,3 @@ For logging the queries Teiid sends to the source DBs, you need to set `org.teii
 
 How to do this? Go to [your Application Server admin interface](http://localhost:9990/console/App.html#logging)
 in `Profile/Core/Logging/Core Categories` and add a `logger category`. 
-
-Former notes (OUTDATED)
------------------------
-
-This installation use THIS products. When we tried to use different versions, they did not work together. For instance, Teiid 8.8 with Jboss 6.3 or  Teiid Designer with Eclipse Luna.
- 
-Java 1.7
-
-teiid-8.8.1
-jboss-eap-6.1
-
-teiid-designer-8.5.0
-Eclipse Kepler
-
-
-$ rsync -a  teiid-8.8.1-jboss-dist/* jboss-eap-6.1/
-
-../bin
-./add-user.sh 
-
-
-$ ./standalone.sh --server-config=standalone-teiid.xml
-
-
-
-http://teiiddesigner.jboss.org/downloads
-
-
-
-
-Follow instruction from: https://community.jboss.org/wiki/TeiidDesigner82QuickStartGuide/
-
-Utilize the Teiid Designer Guides View, which contains many sets of common tasks or actions. First, launch your eclipse/Designer instance and select the Designer perspective.
-
-Windows->Open Perspective -> Other.. -> Teiid Designer 
-
-
-STEP 1:  Define Teiid Model Project
-
-
-
-STEP 2: Create Teiid flat file or DB connection
-
-
-Adding the driver
-Action: go to Preferences,  "Data Management" , "Driver Definitions" node. 
-You should see a list of existing driver 
-definitions. Edit it and update the jar list 
-to point at the jar you want. Delete the one by default. Leave only 1 jar, the one you picked.
-
-Adding  flat file Connection
-Action: Double-click this action to display the Define Model Project dialog. In this dialog, either click New... button to launch the New Model Project wizard, or if you've already defined one or more projects, click the Existing... button to select one. Click OK when finished.
-
-Adding   Connection
-Action: Go to Model JDBC source, create JDBC connection, and create source model. Follow the instructions there.
-
-
-STEP 3: Create source model 
-
-Summary: Source models define the relational structure for your data sources. When added to a VDB and the data source JNDI name is specified the Teiid runtime framework can access the data source and return your source data.
-
-
-STEP 3.5 Create Teiid instance.
-
-Select JBoss EAP 6.1+ Runtime Server !!!!
