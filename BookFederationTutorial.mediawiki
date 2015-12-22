@@ -136,9 +136,9 @@ where tb_books.bk_code = tb_seller.bk_code and
 This section will guide you how to access VDB data using Ontop.
 
 Download these resources for the tutorial:
-* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.owl BookFederation.owl] 
-* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.obda BookFederation.obda].
-* [https://babbage.inf.unibz.it/trac/obdapublic/raw-attachment/wiki/BookFederationTutorial/BookFederation.q BookFederation.q].
+* [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial/BookFederation.owl BookFederation.owl] 
+* [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial/BookFederation.obda BookFederation.obda].
+* [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial/BookFederation.q BookFederation.q].
 
 ==== Define data source connection ====
 
