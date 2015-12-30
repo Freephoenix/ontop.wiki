@@ -2,7 +2,7 @@ __TOC__
 
 Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases|Releases and Changelog]]). 
 
-* You can *Search this Wiki* by first installing a [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
+* TIP: If you are using Chrome, You can '''Search this Wiki''' by installing the [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 
 == Start here ==
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
