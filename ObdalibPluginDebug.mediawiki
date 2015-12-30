@@ -15,6 +15,7 @@ Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_
 2. cd to the directory of ontop and compile the ontop project 
 ```console
 $ cd ontop
+$ mvn clean
 $ mvn install -DskipTests
 ```
 3. Make sure that the JAVA_HOME environment variable is set. For Mac:
@@ -105,8 +106,3 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 === Run / Debug ===
 
 [[attachments/ObdalibPluginDebug/intelliJ-debug.png]]
-
-== Troubleshooting ==
-
-* Problem: Protege doesn't load ontop
- * Possible solution: Check that you there are no other ontop packages in the target directory when you build the package
