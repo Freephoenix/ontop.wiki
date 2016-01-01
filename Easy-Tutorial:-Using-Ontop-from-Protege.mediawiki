@@ -38,7 +38,7 @@ Now you can test connection.
 
 [[attachments/EasyTutorialProtege/img04.png]]
 
-Note that here, <code>:</code> denotes the default prefix (the URI of your ontology), <code>a</code> is a predefined alias for the predicate <code>rdf:type</code>, <code>Book</code> is a concept name in our ontology (hence <code>:Book</code> is the URI of that concept). The triple <code>:book{bk_code} a :Book</code> asserts that the individuals identified by the string <code>:book{bk_code}</code> are instances of the concept <code>Book</code>. Moreover, <code>:bookTitle</code> is a data property in our ontology. More information about the mapping syntax can be found <a href="https://github.com/ontop/ontop/wiki/ObdalibObdaTurtlesyntax">here</a>.
+Note that here, <code>:</code> denotes the default prefix (the URI of your ontology), <code>a</code> is a predefined alias for the predicate <code>rdf:type</code>, <code>Book</code> is a concept name in our ontology (hence <code>:Book</code> is the URI of that concept). The triple <code>:book{bk_code} a :Book</code> asserts that the individuals identified by the string <code>:book{bk_code}</code> are instances of the concept <code>Book</code>. Moreover, <code>:bookTitle</code> is a data property in our ontology. More information about the mapping syntax can be found <a href="https://github.com/ontop/ontop/wiki/Turtlesyntax">here</a>.
 
 7. Now you can test your mapping. Switch to the <code>ontop SPARQL</code> tab, create a new query and call it Booktitles. In the <code>Query Editor</code> field write the query: 
 
