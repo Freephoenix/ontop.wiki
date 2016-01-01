@@ -102,6 +102,7 @@ jdbc:mysql://192.168.174.1/mydb?useCursorFetch=true&defaultFetchSize=150
 jdbc:mysql://10.7.20.39/si_test?sessionVariables=sql_mode='ANSI'
 </pre>
 
+
 === ANSI MODE, QUOTEs and MySQL ===
 
 MySQL uses quotes and double quotes in a non-standard way which can give problems to ontop. Please connect ONLY using ANSI mode, to do this, just use
