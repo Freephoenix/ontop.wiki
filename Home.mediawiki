@@ -1,4 +1,4 @@
-__TOC__
+[[http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png]]
 
 Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases|Releases and Changelog]]). 
 
