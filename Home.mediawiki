@@ -49,3 +49,10 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
 * [[ NameRefactoring | Name Refactoring ]]
 * [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
+
+== How to Cite Ontop == 
+
+If you use ontop in your work, please cite the following reference:
+
+Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. <br/>
+[http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering SPARQL Queries over Relational Databases]. In: ''Semantic Web Journal (2016)'' (to appear).
