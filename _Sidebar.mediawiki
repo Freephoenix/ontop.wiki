@@ -37,3 +37,13 @@
 ** [[ ObdalibPluginDebug | Build/debug Protege plugin]]
 ** [[ SesameReposityDebug | Debug Jetty/Sesame plugin]]
 ** [[ DatatypeInsideOntop | Datatype handling ]]
+* Links
+** [http://ontop.inf.unibz.it/ Official Website]
+** [http://sourceforge.net/projects/ontop4obda/files/ SourceForge]
+** [https://github.com/ontop/ontop/wiki Wiki]
+** [https://groups.google.com/forum/#!forum/ontop4obda Google Group]
+** [https://github.com/ontop/ontop Source Code]
+** [https://www.facebook.com/obdaontop/ Facebook]
+** [https://twitter.com/ontop4obda Twitter]
+** [https://github.com/ontop/ontop/issues Issue Tracker] 
+** [https://travis-ci.org/ontop/ontop Travis CI]
