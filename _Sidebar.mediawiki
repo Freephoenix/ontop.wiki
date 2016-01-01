@@ -8,12 +8,12 @@
 * Using Ontop
 ** [[ObdalibSPARQLendpoint| Ontop as an SPARQL end-point]]
 *** [[Access-Ontop-end-point-with-Twinkle| Access end-point with Twinkle]]
+** [[ontopProUserManual | Ontop Protege plugin]]
+** [[OntopCLI| Command line interface ]] 
+** [[ObdalibRdb2rdf| UR2RML]]
 ** Ontop Java API
 *** [[ObdalibOwlApi| OWL API]]
 *** [[ObdalibSesameApi| Sesame API]] 
-** [[ontopProUserManual | Ontop Protege plugin]]
-** [[OntopCLI| Ontop from command line ]] 
-** [[ObdalibRdb2rdf| UR2RML]]
 ** [[ObdalibMappingExtraction| Mapping Generation]]
 ** [[OntopMaven |Maven]]
 ** [[Ontop Preferences]]
