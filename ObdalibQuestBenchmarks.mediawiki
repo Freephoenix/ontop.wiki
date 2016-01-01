@@ -2,11 +2,10 @@ __TOC__
 
 == Performance ==
 
-Improve your OBDA scenario by following this [[ObdalibQuestPerformanceTuning | recommendations]]
-and this [[ MappingDesignTips | ones ]] too.
+Improve your OBDA scenario by following [[ MappingDesignTips | MappingDesignTips ]].
 
 
-== Ontop Benchmark's ==
+== Ontop Benchmarks ==
 
 Check our new [ https://github.com/ontop/npd-benchmark  NPD Benchmark]!
 
