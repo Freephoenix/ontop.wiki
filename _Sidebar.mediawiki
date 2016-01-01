@@ -4,18 +4,18 @@
 ** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Easy Tutorial: Using Ontop API from Eclipse]] 
 ** [[ObdalibFirstSteps| Other Tutorials]] 
 ** [[ObdalibExamples| Examples]]
-** [[FAQ | Frequently Asked Questions (FAQ)]]
+** [[FAQ | FAQ]]
 * Using Ontop
 ** [[ObdalibSPARQLendpoint| Ontop as an SPARQL end-point]]
-*** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
-** Setup Ontop as API
-*** [[ObdalibOwlApi| Setup Ontop for OWLAPI3]]
-*** [[ObdalibSesameApi| Setup Ontop for Sesame API]] 
-** [[ontopProUserManual | Ontop Protege plugin User Manual ]]
-** [[ObdalibRdb2rdf| Using R2RML]]
-** [[ObdalibMappingExtraction| Mapping Extraction]]
+*** [[Access-Ontop-end-point-with-Twinkle| Access end-point with Twinkle]]
+** Ontop Java API
+*** [[ObdalibOwlApi| OWL API]]
+*** [[ObdalibSesameApi| Sesame API]] 
+** [[ontopProUserManual | Ontop Protege plugin]]
 ** [[OntopCLI| Ontop from command line ]] 
-** [[OntopMaven | Maven Dependencies ]]
+** [[ObdalibRdb2rdf| UR2RML]]
+** [[ObdalibMappingExtraction| Mapping Generation]]
+** [[OntopMaven |Maven]]
 ** [[Ontop Preferences]]
 ** [[UseCases | How people use Ontop ]]
 * Learning more 
@@ -29,12 +29,12 @@
 * Troubleshooting 
 ** [[ObdalibIssues| Known Issues]]
 ** [[ObdalibPluginTroubleshooting| Troubleshooting]] 
-* Developers 
+* Ontop Developers 
 ** [[ DeveloperHowToEclipse | How to use Eclipse to develop Ontop ]]
 ** [[ DeveloperHowToGit | Git workflow ]]
 ** [[ DeveloperHowToUpdateVersion | How to update the version number ]]
 ** [[ DeveloperHowToRelease | How to make a new release ]]
 ** [[ ObdalibPluginDebug | How to build and debug Protege plugin]]
-** [[ SesameReposityDebug | How to debug Jetty with Sesame plugin in IntelliJ Idea]]
+** [[ SesameReposityDebug | How to debug Jetty with Sesame plugin]]
 ** [ https://github.com/ontop/ontop/releases  Previous Releases]
 ** [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
