@@ -49,5 +49,3 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
 * [[ NameRefactoring | Name Refactoring ]]
 * [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
-
-{{TracNotice|{{PAGENAME}}}}
