@@ -11,6 +11,8 @@
 
 ** [[ontopProUserManual | Ontop Protege plugin]]
 *** [[ ontopProInstallation | Installation ]]
+*** [[ ontopProMappingsTab | Design Mappings ]]
+*** [[ ontopProSPARQLTab | Run SPARQL Queries ]]
 *** [[ ontopProShortcuts | Keyboard Shortcuts ]]
 ** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point]]
 *** [[ObdalibQuestSesameInstall| Installation]]
