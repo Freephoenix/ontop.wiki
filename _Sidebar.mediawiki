@@ -21,6 +21,12 @@
 ** [[UseCases | How people use Ontop ]]
 * Learning more 
 ** [[ObdalibQuest| Quest]] 
+*** [[ObdalibQuestIntro| Introduction]]
+*** [[ObdalibQuestOntology| Ontology Language in Quest]] 
+*** [[ObdalibQuestSparql| SPARQL Queries]]
+*** [[JSQLParser| SQL Parser]]
+*** [[Case sensitivity for SQL identifiers]]
+*** [[metadataFetching | Fetching Metadata]]
 ** [[ontopOBDAModel| OBDA Model]] 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
