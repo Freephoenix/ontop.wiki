@@ -38,11 +38,13 @@
 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 *** [[ teiid | Teiid Setup ]]
+*** [[ BookFederationTutorial | Book Federation Tutorial ]]
 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
 *** [[Exact-Mappings | Redundant Unions ]]
 ** [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
+
 * Troubleshooting 
 ** [[FAQ | FAQ]]
 ** [[ObdalibIssues| Known Issues]]
@@ -55,6 +57,7 @@
 ** [[ ObdalibPluginDebug | Build/debug Protege ]]
 ** [[ SesameReposityDebug | Debug Jetty/Sesame ]]
 ** [[ DatatypeInsideOntop | Datatype handling ]]
+
 * Links
 ** [http://ontop.inf.unibz.it/ Official Website]
 ** [http://sourceforge.net/projects/ontop4obda/files/ SourceForge]
