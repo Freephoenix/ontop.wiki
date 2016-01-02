@@ -24,8 +24,8 @@
 ** [[ontopOBDAModel| OBDA Model]] 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
-*** [[Implicit-database-constraints | Eliminate redundant Joins ]]
-*** [[Exact-Mappings | Eliminate redundant Unions ]]
+*** [[Implicit-database-constraints | Redundant Joins ]]
+*** [[Exact-Mappings | Redundant Unions ]]
 ** [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 * Troubleshooting 
 ** [[FAQ | FAQ]]
