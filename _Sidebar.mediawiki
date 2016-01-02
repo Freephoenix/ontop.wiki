@@ -36,8 +36,8 @@
 ** [[ DeveloperHowToGit | Git workflow ]]
 ** [[ DeveloperHowToUpdateVersion | Update version number ]]
 ** [[ DeveloperHowToRelease | Make a new release ]]
-** [[ ObdalibPluginDebug | Build/debug Protege plugin]]
-** [[ SesameReposityDebug | Debug Jetty/Sesame plugin]]
+** [[ ObdalibPluginDebug | Build/debug Protege ]]
+** [[ SesameReposityDebug | Debug Jetty/Sesame ]]
 ** [[ DatatypeInsideOntop | Datatype handling ]]
 * Links
 ** [http://ontop.inf.unibz.it/ Official Website]
