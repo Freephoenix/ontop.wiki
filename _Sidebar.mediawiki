@@ -6,9 +6,12 @@
 ** [[ObdalibFirstSteps| More Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
-* Using Ontop
-** [[ontopProUserManual | Ontop Protege plugin]]
 
+* Using Ontop
+
+** [[ontopProUserManual | Ontop Protege plugin]]
+*** [[ ontopProInstallation | Installation ]]
+*** [[ ontopProShortcuts | Keyboard Shortcuts ]]
 ** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point]]
 *** [[ObdalibQuestSesameInstall| Installation]]
 *** [[ObdalibQuestSesameVirtualWB| Virtual RDF Repository]]
