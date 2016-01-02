@@ -8,12 +8,13 @@
 ** [[FAQ | FAQ]]
 * Using Ontop
 ** [[ontopProUserManual | Ontop Protege plugin]]
+
 ** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point]]
 *** [[ObdalibQuestSesameInstall| Installation]]
-*** [[ObdalibQuestSesameVirtualWB| Setup a Virtual RDF Repository]]
-*** [[ObdalibQuestSesameFAQ| FAQ and Troubleshooting]]
+*** [[ObdalibQuestSesameVirtualWB| Virtual RDF Repository]]
+*** [[ObdalibQuestSesameFAQ| FAQ]]
+*** [[Access-Ontop-end-point-with-Twinkle| Access with Twinkle]]
 
-*** [[Access-Ontop-end-point-with-Twinkle| Access end-point with Twinkle]]
 ** [[OntopCLI| Command line interface ]] 
 ** [[ObdalibRdb2rdf| UR2RML]]
 ** Ontop Java API
