@@ -31,6 +31,7 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 * [[OntopMaven | Using Ontop as Maven Dependencies ]]
 * [[Ontop Preferences]]
 * [[UseCases | How people use -ontop-... ]]
+
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
 * [[ontopOBDAModel| Ontop Mapping Language and OBDA Model ]] 
