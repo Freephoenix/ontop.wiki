@@ -2,7 +2,7 @@
 * Start here 
 ** Easy-Tutorials
 *** [[Easy-Tutorial:-Using-Ontop-from-Protege| Ontop from Protege]] 
-*** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Ontop API from Eclipse]] 
+*** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Ontop Java API]] 
 ** [[ObdalibFirstSteps| Other Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
