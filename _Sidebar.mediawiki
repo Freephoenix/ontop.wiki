@@ -16,9 +16,9 @@
 *** [[ ontopProShortcuts | Keyboard Shortcuts ]]
 ** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point]]
 *** [[ObdalibQuestSesameInstall| Installation]]
-*** [[ObdalibQuestSesameVirtualWB| Virtual RDF Repository]]
-*** [[ObdalibQuestSesameFAQ| FAQ]]
+*** [[ObdalibQuestSesameVirtualWB| Virtual Repository]]
 *** [[Access-Ontop-end-point-with-Twinkle| Access with Twinkle]]
+*** [[ObdalibQuestSesameFAQ| FAQ]]
 
 ** [[OntopCLI| Command line interface ]] 
 ** [[ObdalibRdb2rdf| UR2RML]]
@@ -39,16 +39,16 @@
 *** [[metadataFetching | DB Metadata]]
 
 ** [[ontopOBDAModel| OBDA Model and Ontop Mapping Language]] 
-*** [[TurtleSyntax| Turtle syntax of triple patterns]]
+*** [[TurtleSyntax| Turtle syntax]]
 *** [[URILiteralTemplate| URI and Literal templates]]
 *** [[ObdaFileFormats| OBDA file format]]
 *** [[MetaMapping| Meta Mapping]]
-*** [[ObdalibPluginJDBC| JDBC Drivers and JDBC connectivity]]
+*** [[ObdalibPluginJDBC| JDBC Drivers and connectivity]]
 *** [[MultiSchemaFeaturesIssues| Multi-schema]]
 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 *** [[ teiid | Teiid Setup ]]
-*** [[ BookFederationTutorial | Book Federation Tutorial ]]
+*** [[ BookFederationTutorial | Federation Tutorial ]]
 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
