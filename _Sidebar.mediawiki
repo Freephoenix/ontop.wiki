@@ -28,6 +28,14 @@
 *** [[Case sensitivity for SQL identifiers | SQL Case sensitivity]]
 *** [[metadataFetching | DB Metadata]]
 ** [[ontopOBDAModel| OBDA Model and Ontop Mapping Language]] 
+
+*** [[TurtleSyntax| Turtle syntax of triple patterns]]
+*** [[URILiteralTemplate| URI and Literal templates]]
+*** [[ObdaFileFormats| OBDA file format]]
+*** [[MetaMapping| Meta Mapping]]
+*** [[ObdalibPluginJDBC| JDBC Drivers and JDBC connectivity]]
+*** [[MultiSchemaFeaturesIssues| Multi-schema]]
+
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
