@@ -16,9 +16,9 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
 ** [[Access-Ontop-end-point-with-Twinkle| Access Ontop end-point with Twinkle]]
 * Setup Ontop as API
-** [[ObdalibOwlApi| Setup Ontop for OWLAPI3]]
+** [[ObdalibOwlApi| Setup Ontop for OWLAPI]]
 ** [[ObdalibSesameApi| Setup Ontop for Sesame API]] 
-* [[ontopProUserManual | -ontopPro- Protege plugin User Manual ]]
+* [[ontopProUserManual | Ontop Protege plugin User Manual ]]
 * [[ObdalibRdb2rdf| Using R2RML]]
 * [[ObdalibMappingExtraction| Mapping Extraction]]
 * [[OntopCLI| Ontop from command line ]] 
@@ -54,4 +54,4 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 
 If you use ontop in your work, please cite the following reference:
 
-[1] Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering   SPARQL Queries over Relational Databases]. In: ''Semantic Web Journal (2016)'' (to appear).
+* Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering   SPARQL Queries over Relational Databases]. In: ''Semantic Web Journal (2016)'' (to appear).
