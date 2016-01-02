@@ -1,7 +1,8 @@
 
 * Start here 
-** [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
-** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Easy Tutorial: Using Ontop API from Eclipse]] 
+** Easy-Tutorials
+*** [[Easy-Tutorial:-Using-Ontop-from-Protege| Ontop from Protege]] 
+*** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Ontop API from Eclipse]] 
 ** [[ObdalibFirstSteps| Other Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
@@ -23,10 +24,11 @@
 ** [[ontopOBDAModel| OBDA Model]] 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
-*** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
-*** [[Exact-Mappings | Tuning to eliminate Unions ]]
+*** [[Implicit-database-constraints | Eliminate redundant Joins ]]
+*** [[Exact-Mappings | Eliminate redundant Unions ]]
 ** [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
 * Troubleshooting 
+** [[FAQ | FAQ]]
 ** [[ObdalibIssues| Known Issues]]
 ** [[ObdalibPluginTroubleshooting| Troubleshooting]] 
 * Ontop Developers 
