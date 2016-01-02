@@ -47,6 +47,7 @@ $ ./build-release.sh
 ```console
 $ sftp user,ontop4obda@frs.sourceforge.net
 $ cd /home/pfs/project/o/on/ontop4obda
+# sftp://ghxiao,ontop4obda@frs.sourceforge.net/home/pfs/project/o/on/ontop4obda
 ``` 
 
 * Stage the artifacts in sonatype
