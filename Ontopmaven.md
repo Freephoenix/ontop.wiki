@@ -8,7 +8,7 @@ All artifacts have the groupId `it.unibz.inf.ontop`.
 
 The artifactsId's are `ontop`, `ontop-obdalib-core`,  `ontop-obdalib-owlapi`, `ontop-protege`, `ontop-obdalib-sesame`, `ontop-obdalib-r2rml`,  `ontop-quest-db`, `ontop-quest-owlapi`, `ontop-quest-sesame`,  `ontop-reformulation-core`.
 
-Please alway use the [https://oss.sonatype.org/index.html#nexus-search;quick~ontop latest]] version.
+Please alway use the [latest](https://oss.sonatype.org/index.html#nexus-search;quick~ontop) version.
 
 ### Ontop as an OWLAPI library
 
@@ -63,5 +63,4 @@ and add the bolzano maven repo to your `pom.xml`
 ## A complete example
 
 For a complete example, please visit https://github.com/ontop/ontop-api-examples .
-
 
