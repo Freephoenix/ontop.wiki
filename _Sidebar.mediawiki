@@ -3,7 +3,7 @@
 ** Easy-Tutorials
 *** [[Easy-Tutorial:-Using-Ontop-from-Protege| Ontop from Protege]] 
 *** [[Easy-Tutorial:-Using-Ontop-API-from-Eclipse| Ontop Java API]] 
-** [[ObdalibFirstSteps| Other Tutorials]] 
+** [[ObdalibFirstSteps| More Tutorials]] 
 ** [[ObdalibExamples| Examples]]
 ** [[FAQ | FAQ]]
 * Using Ontop
@@ -20,14 +20,14 @@
 ** [[Ontop Preferences]]
 ** [[UseCases | How people use Ontop ]]
 * Learning more 
-** [[ObdalibQuest| Quest]] 
+** [[ObdalibQuest| Quest SPARQL Engine]] 
 *** [[ObdalibQuestIntro| Introduction]]
-*** [[ObdalibQuestOntology| Ontology Language in Quest]] 
+*** [[ObdalibQuestOntology| Ontology Language]] 
 *** [[ObdalibQuestSparql| SPARQL Queries]]
 *** [[JSQLParser| SQL Parser]]
-*** [[Case sensitivity for SQL identifiers]]
-*** [[metadataFetching | Fetching Metadata]]
-** [[ontopOBDAModel| OBDA Model]] 
+*** [[Case sensitivity for SQL identifiers | SQL Case sensitivity]]
+*** [[metadataFetching | DB Metadata Fetching]]
+** [[ontopOBDAModel| OBDA Model/Mapping Language]] 
 ** [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 ** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
