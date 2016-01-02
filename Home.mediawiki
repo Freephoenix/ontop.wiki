@@ -28,7 +28,7 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 * [[UseCases | How people use -ontop-... ]]
 == Learning more ==
 * [[ObdalibQuest| Quest]] 
-* [[ontopOBDAModel| OBDA Model]] 
+* [[ontopOBDAModel| Ontop Mapping Language and OBDA Model ]] 
 * [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
 * [[ObdalibQuestPerformanceTuning| Performance Tuning]]
 ** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
