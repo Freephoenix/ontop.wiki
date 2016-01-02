@@ -6,11 +6,9 @@ Since the release of version 1.10, Ontop has been deployed to the central maven 
 
 All artifacts have the groupId `it.unibz.inf.ontop`.
 
-The artifactsId's are `ontop`, `ontop-obdalib-core`,  `ontop-obdalib-owlapi3`, `ontop-obdalib-protege4`, `ontop-obdalib-sesame`, `ontop-obdalib-r2rml`,  `ontop-quest-db`, `ontop-quest-owlapi3`, `ontop-quest-sesame`,  `ontop-reformulation-core`.
+The artifactsId's are `ontop`, `ontop-obdalib-core`,  `ontop-obdalib-owlapi`, `ontop-protege`, `ontop-obdalib-sesame`, `ontop-obdalib-r2rml`,  `ontop-quest-db`, `ontop-quest-owlapi`, `ontop-quest-sesame`,  `ontop-reformulation-core`.
 
-You may want to check the up-to-date info at the following link:
-
-https://oss.sonatype.org/index.html#nexus-search;quick~ontop
+Please alway use the [https://oss.sonatype.org/index.html#nexus-search;quick~ontop latest]] version.
 
 ### Ontop as an OWLAPI library
 
