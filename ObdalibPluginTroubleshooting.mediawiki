@@ -1,38 +1,36 @@
 __TOC__
 
-== Troubleshooting ==
+= Troubleshooting =
 
-=== Sesame ===
+== Sesame ==
 * See [[ObdalibQuestSesameFAQ| Sesame Workbench FAQ]]
 * Find useful information about troubleshooting the Sesame Workbench [[ObdalibQuestSesameFAQ| here]].
 
-=== Troubleshoot OWL API ===
+== Troubleshoot Protege plugin ==
 
 === General ===
 
-If you have issues, it is recommended to start Protege so that it displays the system's console. Every alpha and beta version of Quest will print useful debugging messages that will help you debug your problem. Moreover, in order to provide support for debugging we will require that you send us a copy of the debug messages printed in this screen.
+If you have issues, it is recommended to start Protege so that it displays the system's console. Every version of Ontop/Protege will print useful debugging messages that will help you debug your problem. Moreover, in order to provide support for debugging we will require that you send us a copy of the debug messages printed in this screen.
 
 To make Protege display a console you should start it using the scripts <tt>run.sh</tt> or <tt>run.bat</tt>. In '''Windows''', simply click on the <tt>run.bat</tt> file located in your Protege folder. If you are in '''linux''' or '''mac''' open a terminal, <tt>cd</tt> it Protege's main folder and execute the run.sh script. For example:
 
 <pre>
-cd /Applications/Protege_4.1
+cd /Applications/Protege_5
 sh run.sh
 </pre>
 
 ==== Class file has wrong version ====
 
-This error may appear if the Java virtual machine's version is other different than 1.6. To verify the version used by Protege open the log printed by Protege when started using the run.bat or run.sh scripts. In the start of the printout you should see a message like the following:
-<pre>
-Starting Protege 4 OWL Editor (Version 4.1.0, Build = 239)
-Platform:
-    Java: JVM 1.6.0_31-b04-415-10M3646 Memory: 2138M
-    Language: en, Country: US
-    Framework: Apache Software Foundation (1.5)
-    OS: macos (10.6.8)
-    Processor: x86-64
-</pre>
+This error may appear if the Java virtual machine's version is other different than 1.8.
 
-If the JVM version is not 1.6, you should configure your system's path to use by default Java 1.6. You may also modify the run.bat or run.sh scripts to use the correct java version instead of the system's default. 
+```
+$ java -version
+java version "1.8.0_60"
+Java(TM) SE Runtime Environment (build 1.8.0_60-b27)
+Java HotSpot(TM) 64-Bit Server VM (build 25.60-b23, mixed mode)
+```
+
+If the JVM version is not 1.8, you should configure your system's path to use by default Java 1.8. You may also modify the run.bat or run.sh scripts to use the correct java version instead of the system's default. 
 
 ==== JDBC tab missing ====
 
@@ -60,4 +58,3 @@ If you experience the following error message: "Error in identifying column name
 it may be due to casing problems with the SQL identifiers used in your mappings.
 See [[Case-sensitivity-for-SQL-identifiers|this dedicated page]].
 
-{{TracNotice|{{PAGENAME}}}}
