@@ -1,6 +1,6 @@
 __NOTOC__
 
-<img src="http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png" width="150px" alt="Ontop"/>
+<img src="http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png" width="100" alt="Ontop"/>
 
 The most recent release is ontop 1.16.1, released on November 16, 2015. 
 * [http://ontop.inf.unibz.it/?page_id=11 Download]
