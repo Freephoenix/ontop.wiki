@@ -14,14 +14,15 @@
 *** [[ ontopProMappingsTab | Design Mappings ]]
 *** [[ ontopProSPARQLTab | Run SPARQL Queries ]]
 *** [[ ontopProShortcuts | Keyboard Shortcuts ]]
-** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point]]
+
+** [[ObdalibSPARQLendpoint| Ontop SPARQL end-point with Sesame Workbench]]
 *** [[ObdalibQuestSesameInstall| Installation]]
 *** [[ObdalibQuestSesameVirtualWB| Virtual Repository]]
 *** [[Access-Ontop-end-point-with-Twinkle| Access with Twinkle]]
 *** [[ObdalibQuestSesameFAQ| FAQ]]
 
 ** [[OntopCLI| Command line interface ]] 
-** [[ObdalibRdb2rdf| UR2RML]]
+** [[ObdalibRdb2rdf| R2RML]]
 ** Ontop Java API
 *** [[ObdalibOwlApi| OWL API]]
 *** [[ObdalibSesameApi| Sesame API]] 
