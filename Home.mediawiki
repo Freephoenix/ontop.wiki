@@ -1,8 +1,13 @@
-[[http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png]]
+__NOTOC__
 
-Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases|Releases and Changelog]]). 
+<img src="http://ontop.inf.unibz.it/wp-content/uploads/2012/12/ontopLogo-no_text_color.png" width="150px" alt="Ontop"/>
 
-* Tip: If you are using Chrome, You can '''Search this Wiki''' by installing the [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
+The most recent release is ontop 1.16.1, released on November 16, 2015. 
+* [http://ontop.inf.unibz.it/?page_id=11 Download]
+* [[OntopReleases|Release Notes]]
+
+== Search this Wiki ==
+* If you are using Chrome, install [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
 
 == Start here ==
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
@@ -55,3 +60,4 @@ Current version [http://ontop.inf.unibz.it/?page_id=11 v1.16.1] ([[OntopReleases
 If you use ontop in your work, please cite the following reference:
 
 * Diego Calvanese, Benjamin Cogrel, Sarah Komla-Ebri, Roman Kontchakov, Davide Lanti, Martin Rezk, Mariano Rodriguez-Muro, and Guohui Xiao. [http://www.semantic-web-journal.net/content/ontop-answering-sparql-queries-over-relational-databases-1 Ontop: Answering   SPARQL Queries over Relational Databases]. In: ''Semantic Web Journal (2016)'' (to appear).
+
