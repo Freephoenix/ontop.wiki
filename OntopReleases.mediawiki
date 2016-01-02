@@ -2,6 +2,16 @@
 
 __TOC__
 
+=== Next Release ::  Version 1.17.0 ===
+
+* Ontop protege plugin now available on official Protege Plugin Automatic Update
+* Support for Annotation Properties in mappings
+* Improvement of Ontop mapping language for URIs/Literals retrieved from DB columns 
+* Java 8
+* Upgrade OWLAPI to v4
+* Upgrade Protege to 5.0.0-beta-21
+
+
 === November 16, 2015 ::  Version 1.16.1 ===
 
 * Optimizations exploiting foreign key constraints over multiple columns
