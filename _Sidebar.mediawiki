@@ -62,7 +62,8 @@
 ** [[FAQ | FAQ]]
 ** [[ObdalibIssues| Known Issues]]
 ** [[ObdalibPluginTroubleshooting| Troubleshooting]] 
-* Ontop Developers 
+
+* Developer Guides 
 ** [[ DeveloperHowToEclipse | Setup IDE ]]
 ** [[ DeveloperHowToGit | Git workflow ]]
 ** [[ DeveloperHowToUpdateVersion | Update version number ]]
