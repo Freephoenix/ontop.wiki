@@ -11,6 +11,7 @@ __TOC__
 * Java 8
 * Upgrade OWLAPI to v4
 * Upgrade Protege to 5.0.0-beta-21
+* Better structured Wiki: https://github.com/ontop/ontop/wiki
 
 
 === November 16, 2015 ::  Version 1.16.1 ===
