@@ -15,7 +15,7 @@ Check our new [ https://github.com/ontop/npd-benchmark  NPD Benchmark]!
 * [[ObdalibQuestBenchmarksiLog | ILog benchmark]]
 
 
-Benchmarks related to the '''Semantic Index''' can be found [https://babbage.inf.unibz.it/trac/obdapublic/wiki/Semanticindex here]. The semantic index is one of the main optimizations implemented in Quest for classic mode.
+Benchmarks related to the '''Semantic Index''' can be found [[Semanticindex | here]]. The semantic index is one of the main optimizations implemented in Quest for classic mode.
 
 
 
