@@ -53,7 +53,7 @@
 *** [[ teiid | Teiid Setup ]]
 *** [[ BookFederationTutorial | Federation Tutorial ]]
 
-** [[ObdalibQuestPerformanceTuning| Performance Tuning]]
+** [[MappingDesignTips| Performance Tips]]
 *** [[Implicit-database-constraints | Redundant Joins ]]
 *** [[Exact-Mappings | Redundant Unions ]]
 ** [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
