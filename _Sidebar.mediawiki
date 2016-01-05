@@ -67,6 +67,7 @@
 ** [[ DeveloperHowToEclipse | Setup IDE ]]
 ** [[ DeveloperHowToGit | Git workflow ]]
 ** [[ DeveloperHowToUpdateVersion | Update version number ]]
+** [[ Build | Build Ontop Bundles]]
 ** [[ DeveloperHowToRelease | Make a new release ]]
 ** [[ ObdalibPluginDebug | Build/debug Protege ]]
 ** [[ SesameReposityDebug | Debug Jetty/Sesame ]]
