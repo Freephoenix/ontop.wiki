@@ -47,12 +47,13 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 * [[ObdalibPluginTroubleshooting| Troubleshooting]] 
 
 == Developers ==
-* [[ DeveloperHowToEclipse | How to use Eclipse or IntelliJ to develop Ontop ]]
+* [[ DeveloperHowToEclipse | Use Eclipse or IntelliJ to develop Ontop ]]
 * [[ DeveloperHowToGit | Git workflow ]]
-* [[ DeveloperHowToUpdateVersion | How to update the version number ]]
-* [[ DeveloperHowToRelease | How to make a new release ]]
-* [[ ObdalibPluginDebug | How to build and debug Protege plugin]]
-* [[ SesameReposityDebug | How to debug Jetty with Sesame plugin in IntelliJ Idea]]
+* [[ DeveloperHowToUpdateVersion | Update the version number ]]
+* [[ Build | Build Ontop bundles ]]
+* [[ DeveloperHowToRelease | Make a new release ]]
+* [[ ObdalibPluginDebug | Build and debug Protege plugin]]
+* [[ SesameReposityDebug | Debug Jetty with Sesame plugin in IntelliJ Idea]]
 * [ https://github.com/ontop/ontop/releases  Previous Releases]
 * [[ NameRefactoring | Name Refactoring ]]
 * [[ DatatypeInsideOntop | Datatype handling inside Ontop ]]
