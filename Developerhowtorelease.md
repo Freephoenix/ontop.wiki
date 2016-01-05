@@ -8,11 +8,10 @@ $ git checkout -b release/v-number
 ```
 ### Update the version numbers
 
-Update `version.properties`, `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion) to a SNAPSHOT version (e.g. 1.12.0-SNAPSHOT)
+Update `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion) to a SNAPSHOT version (e.g. 1.12.0-SNAPSHOT)
 
 ```console
 $ emacs ./build-release.sh
-$ emacs ./obdalib-core/src/main/resources/it/unibz/krdb/obda/utils/version.properties
 $ emacs ./obdalib-protege41/src/main/resources/plugin.xml
 ```
 
@@ -30,19 +29,20 @@ $ mvn -DperformRelease=true release:prepare
 $ mvn release:perform 
 ```
 
-### Run Build script from server
+### Run build script 
 
 ```console
 $ ./build-release.sh 
 ```
+
 ### Test
 * Travis-CI
-* run ontop-test manually
-* run the protege plugin test
+* run ontop-test module
+* run protege plugin tests
 
 ### Release
 
-* Deploy the packages to SourceForge.
+* Deploy the packages to SourceForge via sftp.
 
 ```console
 $ sftp user,ontop4obda@frs.sourceforge.net
