@@ -1,7 +1,7 @@
 
 === Multiple DBs, XML, XSLs, CSV, etc. ===
 Integrating data with '''-ontop-''' and data federation tools (Teiid). Mapping non-RDBMS sources (e.g., Excel, CSV, XML, etc.)
-* [[InstallingTeiid| Installing Teiid 8.3]]
+* [[teiid| Installing Teiid]]
 * [[BookFederationTutorial| Data Integration Tutorial (Part 1)]]
 * Data Integration Tutorial (Part 2)
 
