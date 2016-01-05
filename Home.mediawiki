@@ -36,7 +36,7 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 * [[ObdalibQuest| Quest]] 
 * [[ontopOBDAModel| Ontop Mapping Language and OBDA Model ]] 
 * [[ObdalibDataIntegration| Multiple DBs, XML, XSLs, CSV, etc.]] 
-* [[ObdalibQuestPerformanceTuning| Performance Tuning]]
+* [[MappingDesignTips| Mapping, Ontology, and Query Design Tips]]
 ** [[Implicit-database-constraints | Tuning to eliminate Joins ]]
 ** [[Exact-Mappings | Tuning to eliminate Unions ]]
 * [[ObdalibQuestBenchmarks| Performance Benchmarks]] 
