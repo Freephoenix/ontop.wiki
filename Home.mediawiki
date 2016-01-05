@@ -8,6 +8,7 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 
 == Search this Wiki ==
 * If you are using Chrome, install [[GitHub-Wiki-Search Extension|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]]
+* [https://www.google.it/?q=site:https://github.com/ontop/ontop/wiki With Google]
 
 == Start here ==
 * [[Easy-Tutorial:-Using-Ontop-from-Protege| Easy Tutorial: Using Ontop from Protege]] 
