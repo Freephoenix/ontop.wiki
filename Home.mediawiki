@@ -16,7 +16,6 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 * [[ObdalibFirstSteps| Other Tutorials]] 
 * [[ObdalibExamples| Examples]]
 * [[FAQ | Frequently Asked Questions (FAQ)]]
-* [[Searching-in-this-Wiki | How to Search in This Documentation]]
 
 == Using -ontop- ==
 * [[ObdalibSPARQLendpoint| Setup Ontop as an SPARQL end-point]]
