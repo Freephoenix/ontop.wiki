@@ -177,6 +177,6 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 select ?title where {?x rdf:type :Store. ?x :sells ?y. ?y rdf:type :Book. ?y :title ?title. ?x :name "Athesia"}
 </pre>
 
-
+[[BookFederationTutorial_Part2| Continue with the second part]]
 
 {{TracNotice|{{PAGENAME}}}}
