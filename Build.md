@@ -9,7 +9,7 @@ How to build Ontop Bundles
 
 * Building Ontop bundles is straightforward: simply invoke `build-release.sh`.
 
-* Make sure the `ontop-build-dependencies` module is checkouted out. If not, run `git submodule init` and `git submodule update`.
+* Make sure the `ontop-build-dependencies` module is checked out. If not, run `git submodule init` and `git submodule update`.
 
 * The built bundles are located in `quest-distribution/`:
  * `ontop-distribution.zip`: Libraries/scripts to use ontop with the OWLAPI or Sesame and from the command line.
