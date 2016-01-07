@@ -1,7 +1,13 @@
 How to build Ontop Bundles
 ==========================
 
-* Building Ontop bundles is pretty straightforward: simply invoke `build-release.sh`.
+* Requirements
+ * Java 8
+ * Maven
+ * git
+ * [git-lfs](https://git-lfs.github.com/)
+
+* Building Ontop bundles is straightforward: simply invoke `build-release.sh`.
 
 * Make sure the `ontop-build-dependencies` module is checkouted out. If not, run `git submodule init` and `git submodule update`.
 
