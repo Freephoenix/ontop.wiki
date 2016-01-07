@@ -25,7 +25,7 @@ The specification is as follows:
 # URI reference (e.g., <code><http://www.example.org/library#BID_FF125></code>) or
 # [[URILiteralTemplate#URI_Template| URI template]]  (e.g., <code><http://www.example.org/library#BID_{id}></code>)
 
-'''Predicate node'''. The predicate node only accept URI reference (e.g., <code><http://www.example.org/library#title></code>)
+'''Predicate node'''. The predicate node only accept URI reference (e.g., <code><http://www.example.org/library#title></code>). 
 
 '''Object node'''. The object node can be one of the following terms:
 
@@ -44,7 +44,7 @@ SELECT x, y FROM subclass
 
 
 <blockquote>
-'''Since v1.9, Ontop  allows to obtain the class names from the database. For example, the following is valid. See [[MetaMapping]] for more details'''
+'''Since v1.9, -ontop-  allows to obtain the class names from the database. For example, the following is valid. See [[MetaMapping]] for more details'''
 
 <pre>
 ?x rdf:type ?y
@@ -52,6 +52,11 @@ SELECT x, y FROM table
 </pre>
 </blockquote>
 
+
+==== Properties ====
+Predicate in the mappings are treated as data properties or object properties based on the definition given in the ontology and the term used in the `Object node`. 
+If the term in the `Object node` is a literal we return a '''data property''', if it is a uri an '''object property'''.
+'''Note''' Since v1.17, -ontop- support the use of annotation properties in mappings. An '''annotation property''' is treated as data property or object property based on the terms used in the '''Object node'''. 
 
 == Compact form ==
 
