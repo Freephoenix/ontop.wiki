@@ -70,6 +70,7 @@ If the type is not specified (for example, for the <code>description</code> prop
 ==== Supported Types ====
 
 The types supported by -ontop- at the moment are:
+* http://www.w3.org/2000/01/rdf-schema#Literal
 * http://www.w3.org/2001/XMLSchema#string
 * http://www.w3.org/2001/XMLSchema#int
 * http://www.w3.org/2001/XMLSchema#integer
@@ -91,6 +92,9 @@ Included in releases after 1.13.1:
 * http://www.w3.org/2001/XMLSchema#nonNegativeInteger
 * http://www.w3.org/2001/XMLSchema#long
 * http://www.w3.org/2001/XMLSchema#unsignedInt
+
+Included in releases after 1.15:
+* http://www.w3.org/2001/XMLSchema#dateTimeStamp
 
 === Language tags ===
 
