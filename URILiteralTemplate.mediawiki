@@ -114,5 +114,5 @@ target        :BID_{id} :title {title}@{lang} .
 
 ===Literals retrieved from DB columns===
 
-When the column of the database contains is considered as an rdfs:Literal it can be written as <code>"{col}"</code>, that is equivalent to {col}^^rdfs:Literal .
+When the column of the database is considered as an rdfs:Literal it can be written as <code>"{col}"</code>, that is equivalent to <code>{col}^^rdfs:Literal</code> .
 
