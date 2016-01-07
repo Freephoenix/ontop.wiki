@@ -192,11 +192,9 @@ In Ontop 1.15 we added xsd:dateTimeStamp.
 
 *'''Oracle driver''' With oracle driver v11 and up, theres a problem with date, oracle returns the wrong SQL type for DATE columns, it returns TIMESTAMP instead of DATE and ontop assigned xsd:dateTime instead of xsd:date. Manually type those columns. Different driver versions for oracle return different formats for TIMESTAMP, we support v11 and less format as: dd-MMM-yy HH.mm.ss.SSSSSS aa
 
-*'''Mapping Datatype repair'''
-When no information about the datatype is given in the ontology and in the mapping  we consider the type of the database.
+*'''Mapping Datatype repair''' When no information about the datatype is given in the ontology and in the mapping  we consider the type of the database.
 The same for particular cases of property that are not defined in the ontology and annotation properties . 
 
-*'''SPARQL query'''
-When we query datatype in SPARQL we do not support subtype. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
+*'''SPARQL query''' When we query datatype in SPARQL we do not support subtype. For example if we ask for xsd:integer only type defined as xsd:integer will be returned. If we want between the result also the type defined as xsd:positiveInteger, we have to ask for them explicitly in the query.
  
 {{TracNotice|{{PAGENAME}}}}
