@@ -49,7 +49,7 @@ target        <:{col1}> :title <p:{col2}>
 
 ===URIs retrieved from DB columns===
 
-If we know that the column of the database contains a valid URI it can be written as <code><{col}></code>.
+When the column of the database contains a valid URI it can be written as <code><{col}></code>.
 
 == Literal Template ==
 The simplest literal template is merely a placeholder, e.g., <code>{name}</code>. Since in an RDF graph literals can be typed and have language tags, a literal template can also be typed and tagged. 
@@ -114,5 +114,5 @@ target        :BID_{id} :title {title}@{lang} .
 
 ===Literals retrieved from DB columns===
 
-If we want that the column of the database is considered as an rdfs:Literal it can be written as <code>"{col}"</code>.
+When the column of the database contains is considered as an rdfs:Literal it can be written as <code>"{col}"</code>, that is equivalent to {col}^^rdfs:Literal .
 
