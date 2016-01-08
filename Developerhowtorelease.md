@@ -33,7 +33,7 @@ $ mvn -DperformRelease=true release:prepare
 $ mvn release:perform 
 ```
 
-### Build Ontop bundles
+### [[Build Ontop bundles|Build]]
 
 ```console
 $ ./build-release.sh 
