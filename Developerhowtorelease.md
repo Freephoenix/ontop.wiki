@@ -1,5 +1,9 @@
 # How to release to a new version
 
+### Update documents
+
+- `README.md` files in `ontop-protege` and `quest-distribution`
+
 ###  Create a git branch for release
 
 ```console
@@ -53,7 +57,7 @@ $ cd /home/pfs/project/o/on/ontop4obda
 * Stage the artifacts in sonatype
 https://oss.sonatype.org 
 
-* Update the document of wiki and ontop website
+* Update [[Home]] and [[OntopReleases]] of this GitHub Wiki
 
 * Send release emails to several mail lists
 
