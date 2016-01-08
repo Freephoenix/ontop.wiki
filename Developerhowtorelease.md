@@ -8,7 +8,8 @@ $ git checkout -b release/v-number
 ```
 ### Update the version numbers
 
-Update `plugin.xml` and `build-release.sh` as in [How to update Version number](/ontop/ontop/wiki/Developerhowtoupdateversion) to a SNAPSHOT version (e.g. 1.12.0-SNAPSHOT)
+Update pom.xml files by Maven plugin to a SNAPSHOT version:
+$ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT 
 
 ```console
 $ emacs ./build-release.sh
