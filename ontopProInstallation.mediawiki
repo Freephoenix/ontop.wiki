@@ -1,5 +1,11 @@
 __TOC__
 
+
+
+-------------------------
+
+= Ontop 1.15 and earlier =
+
 == Requirements ==
 
 * Java Runtime Environment version 1.7.x ('''JRE 1.7'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
