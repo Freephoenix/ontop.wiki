@@ -13,7 +13,7 @@ How to build Ontop Bundles
 
 * The built bundles are located in `quest-distribution/`:
  * `ontop-distribution.zip`: Libraries/scripts to use ontop with the OWLAPI or Sesame and from the command line.
- * `ontop-protege-plugin.zip`: plugin for Protege 5.x installation files (drop them in Protege’s plugins folder).
+ * `it.unibz.inf.ontop.protege.jar`: plugin for Protege 5.x installation files (drop it in Protege’s plugins folder).
  * `ontop-sesame-webapps.zip`: WAR files required to create a Quest SPARQL end-point webapp. Drop this into the webapps folder of your Servlet server (currently ONLY Jetty is supported).
  * `ontop-protege-bundle.zip` : Protege 5.0 bundled with Ontop and JDBC plugins. This is ready to run package, use the run.sh or run.bat start scripts.
  * `ontop-jetty-bundle.zip` : Jetty 8 + Sesame workbench + Ontop ready to run a SPARQL end-point.
