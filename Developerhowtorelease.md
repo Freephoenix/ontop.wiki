@@ -9,11 +9,10 @@ $ git checkout -b release/v-number
 ### Update the version numbers
 
 Update pom.xml files by Maven plugin to a SNAPSHOT version:
-$ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT 
+
 
 ```console
-$ emacs ./build-release.sh
-$ emacs ./obdalib-protege41/src/main/resources/plugin.xml
+$ mvn versions:set -DnewVersion=2.0.0-SNAPSHOT 
 ```
 
 
