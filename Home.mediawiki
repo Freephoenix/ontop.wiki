@@ -48,7 +48,6 @@ The most recent release is ontop 1.16.1, released on November 16, 2015.
 == Developers ==
 * [[ DeveloperHowToEclipse | Use Eclipse or IntelliJ to develop Ontop ]]
 * [[ DeveloperHowToGit | Git workflow ]]
-* [[ DeveloperHowToUpdateVersion | Update the version number ]]
 * [[ Build | Build Ontop bundles ]]
 * [[ DeveloperHowToRelease | Make a new release ]]
 * [[ ObdalibPluginDebug | Build and debug Protege plugin]]
