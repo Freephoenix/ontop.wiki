@@ -3,6 +3,7 @@
 ### Update documents
 
 - `README.md` files in `ontop-protege` and `quest-distribution`
+- `update.properties` file in `ontop-protege`
 
 ###  Create a git branch for release
 
