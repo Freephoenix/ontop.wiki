@@ -5,9 +5,11 @@ __TOC__
 === Next Release ::  Version 1.17.0 ===
 
 * Ontop protege plugin now available on official Protege Plugin Automatic Update
+* Ontop protege plugin is packed as one jar now - no need for separated OSGI JDBC configuration jars 
 * Support for Annotation Properties in mappings
 * Improvement of Ontop mapping language for URIs/Literals retrieved from DB columns 
 * Support for SPARQL VALUES keyword for SPARQL federation
+* Support for non-ANSI mode of MySQL database
 * Java 8
 * Upgrade OWLAPI to v4
 * Upgrade Protege to 5.0.0-beta-21
