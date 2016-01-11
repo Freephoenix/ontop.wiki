@@ -1,0 +1,1 @@
+Moved to [[Sesame-SPARQL-endpoint-installation]]
