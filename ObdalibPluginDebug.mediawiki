@@ -7,38 +7,28 @@ This page describe how to debug Protege Plugin of Ontop from Eclipse or IntelliJ
 <b>If you just want to test the plugin (without debugging), you only need to follow the step of building the protege plugin and run protege as usual.</b>
 
 == Build the protege plugin ==
+The suggested procedure is 
 
-1. Download the protege bundle 
-
-Download Protege bundle from the ontop website (http://ontop.inf.unibz.it/?page_id=11) and unzip it to e.g. `~/Downloads/Protege_5`
-
-2. cd to the directory of ontop and compile the ontop project 
+1. cd to the directory of ontop and run the script to compile the code and build ontop bundles 
 ```console
 $ cd ontop
-$ mvn clean
-$ mvn install -DskipTests
+$ ./build-release.sh
 ```
-3. Make sure that the JAVA_HOME environment variable is set. For Mac:
-```console
-$ vim .bash_profile 
-Add this line:  export JAVA_HOME=$(/usr/libexec/java_home)
-$ source .bash_profile
-```
-4. create the protege plugin
+See  [[Build | here]] in case of troubles building the bundles. 
 
+2. unzip the protege bundle from the ontop-build-dependencies
 ```console
-$ cd obdalib-protege41
-$ mvn bundle:bundle -DskipTests
-```
-5. copy the generated plugin into the Protege 
-
-```console
-$ cp target/it.unibz.inf.obda.p4plugin-1.11.0.jar ~/Downloads/Protege_5/plugins/
+$ cd ontop-build-dependencies
+$ unzip protege-5.0.0-beta-21-platform-independent.zip -d protege
 ```
 
+3. copy the generated plugin from ontop-protege into Protege 
+```console
+cp ../quest-distribution/ontop-protege/it.unibz.inf.ontop.protege-x.xx.x-SNAPSHOT.jar protege/Protege-x.x.x/plugins/
+```
 <b>Be sure that there is only one Protege plugin in the <code>plugins</code> directory of Protege</b>
 
-<b>Note that every time you modify the code, you need to recompile the ontop project and re-generate the plugin</b>
+<b>Note that every time you modify the code, you need to recompile and build the ontop distribution  following the steps previously presented</b>
 
 == Debug in Eclipse ==
 
@@ -47,7 +37,7 @@ Create new run configuration in Eclipse, call it "run protege" or similar.
 
 Set the following arguments:
 
-Project: <code>ontop-protege4</code>
+Project: <code>ontop-protege</code>
 
 Main Class: <code>org.protege.osgi.framework.Launcher</code>
 
@@ -56,16 +46,23 @@ Main Class: <code>org.protege.osgi.framework.Launcher</code>
 Set the VM args to 
 
 ```
--Dosgi.clean=true
--Dlog4j.configuration=file:log4j.xml
--Dorg.protege.allow.directory.bundles=true
--Dorg.protege.plugin.extra="${workspace_loc:ontop-protege4}\target\classes"
--Xmx3072m
+-Xmx500M -Xms200M
+-Dlogback.configurationFile=conf/logback.xml
+-DentityExpansionLimit=100000000 
+-Dfile.encoding=UTF-8 
+-XX:CompileCommand=exclude,javax/swing/text/GlyphView,getBreakSpot
 ```
 
 [[attachments/ObdalibPluginDebug/screen2.png]]
 
-Add two jars from Protege to the classpath
+Add jars from Protege to the classpath
+
+bundles/guava.jar
+bundles/logback-classic.jar
+bundles/logback-core.jar
+bundles/slf4j-api.jar
+bin/org.apache.felix.main.jar
+bin/protege-launcher.jar
 
 [[attachments/ObdalibPluginDebug/screen3.png]]
 
@@ -81,8 +78,16 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 == Debug in IntelliJ ==
 
 === Module Setting ===
+Add jars from Protege to the classpath
 
-[[attachments/ObdalibPluginDebug/intelliJ-module.png]]
+bundles/guava.jar
+bundles/logback-classic.jar
+bundles/logback-core.jar
+bundles/slf4j-api.jar
+bin/org.apache.felix.main.jar
+bin/protege-launcher.jar
+
+[[attachments/ObdalibPluginDebug/Screenshotpackage.png]]
 
 === Run Configuration ===
 
@@ -91,18 +96,18 @@ You can set the breakpoint in Eclipse like in the following screen shot.
 * VM Options
 
 ```
--Dosgi.clean=true
--Dlog4j.configuration=file:log4j.xml
--Dorg.protege.allow.directory.bundles=true
--Dorg.protege.plugin.extra="${workspace_loc:ontop-protege4}\target\classes"
--Xmx3072m
+-Xmx500M -Xms200M
+-Dlogback.configurationFile=conf/logback.xml
+-DentityExpansionLimit=100000000 
+-Dfile.encoding=UTF-8 
+-XX:CompileCommand=exclude,javax/swing/text/GlyphView,getBreakSpot
 ```
 * Working Directory: directory of Protege
 
-* Use classpath of module: <code>ontop-protege4</code>
+* Use classpath of module: <code>ontop-protege</code>
 
-[[attachments/ObdalibPluginDebug/intelliJ-run-config.png]]
+[[attachments/ObdalibPluginDebug/ScreenshotConfiguration.png]]
 
 === Run / Debug ===
 
-[[attachments/ObdalibPluginDebug/intelliJ-debug.png]]
+[[attachments/ObdalibPluginDebug/Screenshotdebug.png]]
