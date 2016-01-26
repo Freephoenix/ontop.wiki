@@ -1,8 +1,8 @@
 __TOC__
 
-= Run/Debug Protege Plugin from Eclipse or IntelliJ =
+= Run/Debug Protege Plugin from IntelliJ =
 
-This page describe how to debug Protege Plugin of Ontop from Eclipse or IntelliJ.
+This page describe how to debug Protege Plugin of Ontop from  IntelliJ.
 
 <b>If you just want to test the plugin (without debugging), you only need to follow the step of building the protege plugin and run protege as usual.</b>
 
@@ -29,51 +29,6 @@ cp ../quest-distribution/ontop-protege/it.unibz.inf.ontop.protege-x.xx.x-SNAPSHO
 <b>Be sure that there is only one Protege plugin in the <code>plugins</code> directory of Protege</b>
 
 <b>Note that every time you modify the code, you need to recompile and build the ontop distribution  following the steps previously presented</b>
-
-== Debug in Eclipse ==
-
-The version of Eclipse used in this document is Kepler.
-Create new run configuration in Eclipse, call it "run protege" or similar.
-
-Set the following arguments:
-
-Project: <code>ontop-protege</code>
-
-Main Class: <code>org.protege.osgi.framework.Launcher</code>
-
-[[attachments/ObdalibPluginDebug/screen1.png]]
-
-Set the VM args to 
-
-```
--Xmx500M -Xms200M
--Dlogback.configurationFile=conf/logback.xml
--DentityExpansionLimit=100000000 
--Dfile.encoding=UTF-8 
--XX:CompileCommand=exclude,javax/swing/text/GlyphView,getBreakSpot
-```
-
-[[attachments/ObdalibPluginDebug/screen2.png]]
-
-Add jars from Protege to the classpath
-
-bundles/guava.jar
-bundles/logback-classic.jar
-bundles/logback-core.jar
-bundles/slf4j-api.jar
-bin/org.apache.felix.main.jar
-bin/protege-launcher.jar
-
-[[attachments/ObdalibPluginDebug/screen3.png]]
-
-Now you can debug/run the protege plugin. If you see the following warning, simply ignore it.
-
-[[attachments/ObdalibPluginDebug/screen4.png]]
-
-You can set the breakpoint in Eclipse like in the following screen shot.
-
-[[attachments/ObdalibPluginDebug/screen5.png]]
-
 
 == Debug in IntelliJ ==
 
