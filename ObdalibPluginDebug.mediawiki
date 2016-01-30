@@ -21,7 +21,6 @@ $ cd ontop/ontop-protege
 $ mvn clean install bundle:bundle -DskipTests
 ```
  
-
 2. unzip the protege bundle from the ontop-build-dependencies
 ```console
 $ cd ontop-build-dependencies
