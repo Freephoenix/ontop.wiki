@@ -21,7 +21,7 @@ __TOC__
 * [http://www.inf.unibz.it/tones/ Tones]
 * [http://www.roman-ep.net/ EPNet (Production and Distribution of Food during the Roman Empire: Economic and Political Dynamics)]: is using Ontop to ease the access of scholars to historical and cultural data.
 * Ontop inside Protégé and Quest REST server are part of the basic proposal of the Semantic Technologies Architecture for the European Commission (STAEC). It's function is to describe R2RML transformations, provide basic reasoning and return query results.
-* [http://www.emaritime.de/projects/emsec/ EMSEC] (real-time services for the maritime security) is a German BMBF (Federal Ministry of Research and Education) funded project. It is using Ontop for data integration, aiming to support the maritime security by improving the availability and accessibility of relevant data and information ashore and offshore
+* [http://www.emaritime.de/projects/emsec/ EMSEC] (real-time services for the maritime security) is a German BMBF (Federal Ministry of Research and Education) funded project. It is using Ontop for integrating ashore and offshore data.
 
 = External Code Contributors =
 * [http://complexible.com/ Complexible Inc.]: Dr. Evren Sirin.
