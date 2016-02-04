@@ -17,8 +17,7 @@ $ source .bash_profile
 
 2. cd to the directory of ontop and run the script to compile the code and build ontop bundles 
 ```console
-$ cd ontop/ontop-protege
-$ mvn clean install bundle:bundle -DskipTests
+$ mvn clean install -DskipTests
 ```
 
 2. unzip the protege bundle from the ontop-build-dependencies
@@ -30,7 +29,9 @@ See  [[Build | here]] in case the folder ontop-build-dependencies is empty.
 
 3. copy the generated plugin from ontop-protege into Protege 
 ```console
-cp target/it.unibz.inf.ontop.protege-1.17.0-SNAPSHOT.jar ../ontop-build-dependencies/protege/Protege-5.0.0-beta-21/plugins/
+$ cd ontop/ontop-protege
+$ mvn bundle:bundle 
+$ cp target/it.unibz.inf.ontop.protege-1.17.0-SNAPSHOT.jar ../ontop-build-dependencies/protege/Protege-5.0.0-beta-21/plugins/
 ```
 <b>Be sure that there is only one Protege plugin in the <code>plugins</code> directory of Protege</b>
 
