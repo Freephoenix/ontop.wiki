@@ -2,7 +2,7 @@
 
 __TOC__
 
-=== Next Release ::  Version 1.17.0 ===
+=== February 4, 2016 ::  Version 1.17.0 ===
 
 * Protege
 ** Ontop protege plugin now available on official Protege Plugin Repository!
