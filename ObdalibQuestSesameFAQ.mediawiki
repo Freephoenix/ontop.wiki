@@ -57,7 +57,7 @@ yes
 </pre>
 [[attachments/ObdalibQuestSesameFAQ/console-deleted.png]]
 
-For more information about the Sesame console, click [http://www.openrdf.org/doc/sesame2/users/ch07.html here].
+For more information about the Sesame console, click [http://rdf4j.org/sesame/2.7/docs/users.docbook?view#Command_line_tools here].
 
 === Debug Sesame workbench ===
 It is possible to see the log of sesame workbench going to the data directory [ADUNA_DATA]. 
