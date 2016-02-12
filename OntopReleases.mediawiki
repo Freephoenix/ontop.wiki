@@ -2,6 +2,7 @@
 
 __TOC__
 
+<a name="v1.17"></a>
 === February 4, 2016 ::  Version 1.17.0 ===
 
 * Protege
