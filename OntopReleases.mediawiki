@@ -16,7 +16,7 @@ __TOC__
 * Support for SPARQL VALUES keyword for SPARQL federation
 * Java 8
 * Upgrade OWLAPI to v4.1.3 (latest version)
-
+* Bash Completion for command line interface
 * Better structured Wiki: https://github.com/ontop/ontop/wiki
 
 
