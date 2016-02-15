@@ -32,6 +32,9 @@ $ mvn -DperformRelease=true release:prepare
 
 # stage the release
 $ mvn release:perform 
+
+# Or stage from a Git tag
+# mvn release:perform  -DconnectionUrl=scm:git:git@github.com:ontop/ontop.git -Dtag=ontop-1.17.0
 ```
 
 ### [[Build Ontop bundles|Build]]
