@@ -1,6 +1,10 @@
 == Ontop Releases ==
 
 __TOC__
+<a name="v1.17.1"></a>
+=== February 16, 2016 ::  Version 1.17.1 ===
+* Bug Fixes
+** Fix an issue when creating new datasource
 
 <a name="v1.17"></a>
 === February 4, 2016 ::  Version 1.17.0 ===
