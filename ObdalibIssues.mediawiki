@@ -187,12 +187,14 @@ http://example.org/{id1} = http://example.org/{id2} -> SUPPORTED
 *'''Double/Real''' and other precision datatypes behave differently in each database.
 *'''ORDER BY''' in SQL Server: It is not possible to use LIMIT or OFFSET without an ORDER BY clause. Exceptions: OBDAException: Error executing SQL query: Incorrect syntax near 'OFFSET'. OBDAException: Error executing SQL query: Invalid usage of the option FIRST in the FETCH statement.
 *'''ORDER BY''' in H2: in presence of an Union, the last version of H2 (1.4.), it orders both subqueries independently of each other giving wrong results. See SPARQL-compliance test offset-1
-*'''UNOPTIMIZED SQL OPERATORS/FUNCTIONS''': MIN/MAX, CASE, WHEN clause, NUMERIC FUNCTIONS, STRING FUNCTIONS, DATE FUNCTIONS, NESTED SELECTS, MATCHES, RIGHT/FULL/SELF/CARTESIAN JOIN, SUBJOIN, ALL, ANY, UNION, INTERSECT, MINUM and EXCEPT 
+*'''UNOPTIMIZED SQL OPERATORS/FUNCTIONS''': MIN/MAX, CASE, WHEN clause, DATE FUNCTIONS, NESTED SELECTS, MATCHES, RIGHT/FULL/SELF/CARTESIAN JOIN, SUBJOIN, ALL, ANY, UNION, INTERSECT, MINUM and EXCEPT 
 *:Unoptimized sql operators will be transformed in view and generate a result.
 *'''UNSUPPORTED SQL OPERATORS''':  EXISTS, UNIQUE, TOP 
 *'''REGEX OPERATOR''' is not supported by MsSQL and DB2, while the other databases handle it differently
 *'''ALIAS''' cannot be repeated see also [[Case sensitivity for SQL identifiers]]
 *'''REPLACE''' is translated in the databases H2, Postgres and Oracle with regexp_replace.
+*Mysql Server works only with ANSI_QUOTES enabled, using double quotes for identifiers.
+
 
 === R2RML mappings ===
 *no support for '''inverseExpression'''
