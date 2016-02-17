@@ -58,3 +58,14 @@ If you experience the following error message: "Error in identifying column name
 it may be due to casing problems with the SQL identifiers used in your mappings.
 See [[Case-sensitivity-for-SQL-identifiers|this dedicated page]].
 
+==== MySQL Server does not support double quotes as identifiers ====
+To use ontop and Mysql Server ANSI_QUOTES mode should be enabled.
+By default the " character can be used to enclose string literals just like ', while
+in ANSI_QUOTES mode the " character can be used to enclose identifiers just like ` .
+
+The following query will produce different results (or errors) depending on SQL mode:
+<pre>
+SELECT "column" FROM table WHERE foo = "bar"
+</pre>
+#ANSI_QUOTES disabled : The query will select the string literal "column" where column foo is equal to string "bar"
+#ANSI_QUOTES enabled : The query will select the column column where column foo is equal to column bar
