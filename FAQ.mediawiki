@@ -37,7 +37,7 @@ We recommend to Start following an easy example:
 [[SimpleHelloWorldTutorial|this example]] 
 
 ==== How Do I use ontop together with Protege?====
-See this [[ObdalibOntoproPlugin| page]].
+See this [[ontopProUserManual| page]].
 
 ==== Why Sesame Workbench refuse to delete some repositories? ====
 
