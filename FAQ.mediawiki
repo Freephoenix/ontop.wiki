@@ -23,6 +23,11 @@ If you experience the following error message: "Error in identifying column name
 it may be due to casing problems with the SQL identifiers used in your mappings.
 See [[Case-sensitivity-for-SQL-identifiers|this dedicated page]].
 
+==== MySQL Server does not support double quotes as identifiers ====
+To use ontop and Mysql Server ANSI_QUOTES mode should be enabled.
+By default the " character can be used to enclose string literals just like ', while
+in ANSI_QUOTES mode the " character can be used to enclose identifiers just like ` .
+
 ==== What is the mapping syntax?====
 To learn the mapping language [page](https://github.com/ontop/ontop/wiki/ObdalibQuestMappinglanguage).
 To see how to produce [[MappingDesignTips| efficient mappings]] (under construction.)
