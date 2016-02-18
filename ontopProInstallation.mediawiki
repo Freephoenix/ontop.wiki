@@ -6,7 +6,6 @@ __TOC__
 
 * Java Runtime Environment version 1.8.x ('''JRE 1.8'''). Follow [http://www.java.com/en/download/manual.jsp these intructions] if you haven't installed Java yet.
 * '''Protégé version 5'''. Follow [http://protegewiki.stanford.edu/wiki/Protege-OWL_4_FAQ#How_do_I_install_Protege-OWL.3F these instructions] to install Protégé in your machine. If you are new in Protégé we recommend to follow [http://protegewiki.stanford.edu/wiki/Protege4UserDocs#Protege-OWL_Editor this tutorial].
-* '''The JDBC Plugins for Protege'''. See below.
 
 == Bundle installation ==
 
