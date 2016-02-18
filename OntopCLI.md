@@ -127,6 +127,7 @@ x
 The second option is the '''materialization utility''', it does not need any query file, but instead, needs the user to specify a format in which he/she wants the output (either to terminal or output file). Materialization is helpful when you want to generate RDF data out of your database, using the provided mappings. This utility will take all the triples that the mappings can produce from the data source, and write it to file or terminal surface. For large sets of data the result will be large and might take some seconds to produce. The user can choose between three different formats of output: Turtle, N3 or RDF/XML. 
 
 ```
+$ ./ontop help materialize
 NAME
         ontop materialize - Materialize the RDF graph exposed by the mapping and
         the OWL ontology
