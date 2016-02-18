@@ -188,6 +188,7 @@ $ ~/opt/ontop-1.15/ontop materialize -l jdbc:h2:tcp://localhost/./../data/books 
 ## ontop mapping
 
 ```
+$ ./ontop help mapping
 NAME
         ontop mapping - Manipulate mapping files
 
@@ -207,6 +208,7 @@ SYNOPSIS
 ###  `ontop mapping to-r2rml`
 
 ```
+$ ./ontop help mapping to-r2rml
 NAME
         ontop mapping to-r2rml - Convert ontop native mapping format (.obda) to
         R2RML format
@@ -228,6 +230,7 @@ OPTIONS
 ### `ontop mapping to-obda`
 
 ```
+$ ./ontop help mapping to-obda
 NAME
         ontop mapping to-obda - Convert R2RML format to ontop native mapping
         format (.obda)
@@ -247,6 +250,7 @@ OPTIONS
 ###  `ontop mapping pretty-r2rml`
 
 ```
+$ ./ontop help mapping pretty-r2rml
 NAME
         ontop mapping pretty-r2rml - prettify R2RML file using Jena
 
@@ -265,6 +269,7 @@ OPTIONS
 ## ontop bootstrap
 
 ```
+$ ./ontop help bootstrap
 NAME
         ontop bootstrap - Bootstrap ontology and mapping from the database
 
