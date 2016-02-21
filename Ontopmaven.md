@@ -8,7 +8,7 @@ All artifacts have the groupId `it.unibz.inf.ontop`.
 
 The artifactsId's are `ontop`, `ontop-obdalib-core`,  `ontop-obdalib-owlapi`, `ontop-protege`, `ontop-obdalib-sesame`, `ontop-obdalib-r2rml`,  `ontop-quest-db`, `ontop-quest-owlapi`, `ontop-quest-sesame`,  `ontop-reformulation-core`.
 
-Please alway use the [latest](https://oss.sonatype.org/index.html#nexus-search;quick~ontop) version.
+Please always use the [latest](https://oss.sonatype.org/index.html#nexus-search;quick~ontop) version.
 
 ### Ontop as an OWLAPI library
 
