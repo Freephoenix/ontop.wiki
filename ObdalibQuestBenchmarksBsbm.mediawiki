@@ -1,6 +1,6 @@
 === 1. Introduction ===
 
-The [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/ Berlin SPARQL Benchmark] (BSBM) is a benchmark for comparing the performance of storage systems that expose SPARQL endpoints. Such systems include native RDF stores, Named Graph stores, systems that map relational databases into RDF, and SPARQL wrappers around other kinds of data sources. The benchmark is built around an e-commerce use case, where a set of products is offered by different vendors and consumers have posted reviews about products.
+The [http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/ Berlin SPARQL Benchmark] (BSBM) is a benchmark for comparing the performance of storage systems that expose SPARQL endpoints. Such systems include native RDF stores, Named Graph stores, systems that map relational databases into RDF, and SPARQL wrappers around other kinds of data sources. The benchmark is built around an e-commerce use case, where a set of products is offered by different vendors and consumers have posted reviews about products.
 
 This document presents the results of running the Berlin SPARQL Benchmark against:
 
