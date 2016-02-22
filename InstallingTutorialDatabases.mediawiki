@@ -8,7 +8,7 @@ There are two ways to setup the tutorial databases, the easy way using the pre-p
 
 This is the easiest and recommended way of using the tutorial databases. You will need to have Java JDK 1.6 installed. To use this option do as follows:
 
-#Download the [http://obda.inf.unibz.it/files/h2-ontop-050213.zip pre-bundled H2 server from our download website].
+#Download the [https://sourceforge.net/projects/ontop4obda/files/sample-data/h2-ontop-20160114.zip/download pre-bundled H2 server from our download website].
 # Unzip the file into any folder, e.g., h2/
 # Start the server using the scripts <tt>h2.sh</tt> or <tt>h2.bat</tt>. To do this in windows simply double click on h2.bat. In Mac/Linux do as follows:
 ##Open a terminal
@@ -24,13 +24,9 @@ At this point a terminal window will be opened (nothing is printed there) but th
 Additionally you can browse the content of the databases. After the server starts, a browser window will open, there you may explore the content of the databases by connecting to each of them. Just replace the connection string with one of the following connection strings:
 
 <pre>
-jdbc:h2:tcp://localhost/bookstores;DATABASE_TO_UPPER=FALSE
+jdbc:h2:tcp://localhost/./books;DATABASE_TO_UPPER=FALSE
 
-jdbc:h2:tcp://localhost/enrollment;DATABASE_TO_UPPER=FALSE
-
-jdbc:h2:tcp://localhost/books;DATABASE_TO_UPPER=FALSE
-
-jdbc:h2:tcp://localhost/helloworld;DATABASE_TO_UPPER=FALSE 
+jdbc:h2:tcp://localhost/./helloworld;DATABASE_TO_UPPER=FALSE 
 </pre>
 
 In all these cases the login is <tt>sa</tt> and the password field is empty.
