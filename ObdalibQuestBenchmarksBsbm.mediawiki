@@ -420,8 +420,7 @@ Changes to ''virtuoso.ini'':
  StopCompilerWhenXOverRunTime = 1
 </pre>
 
-The following script provided by BSBM website was used to create tables and views: http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/V2/results/store_config_files/create_tables_and_rdf_view.sql
-
+The following script provided by BSBM website was used to create tables and views: http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/results/store_config_files/create_tables_and_rdf_view.sql
 Virtuoso SQL dumps were generated and then imported intoVirtuoso RDBMS via '''isql-vt'''.
 
 '''Load Time:'''
