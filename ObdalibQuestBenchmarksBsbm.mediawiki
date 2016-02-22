@@ -17,7 +17,7 @@ SQL version of the benchmark was run against MySQL 5.5.24.
 
 === 2. Benchmark dataset ===
 
-The datasets were generated using the BSBM data generator and fulfill the characteristics described in section the [http://www4.wiwiss.fu-berlin.de/bizer/BerlinSPARQLBenchmark/V2/spec/index.html#dataset BSBM specification]. 
+The datasets were generated using the BSBM data generator and fulfill the characteristics described in section the [http://wifo5-03.informatik.uni-mannheim.de/bizer/berlinsparqlbenchmark/spec/index.html#dataset BSBM specification]. 
 Five datasets with sizes ''250k, 1M, 5M, 25M and 100M'' were used (where ''1M'' means ''1,000,000'' triples).
 
 
