@@ -29,32 +29,32 @@ PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
 Original queries from LUBM:
 
 1.
-```turtle 
+```turtle
 SELECT ?x 
 WHERE { ?x a :GraduateStudent. 
 ?x :takesCourse <http://www.Department0.University0.edu/GraduateCourse0> .}
 ```
 
 2.
-```turtle 
+```turtle
 SELECT ?x ?y 
 WHERE { ?y a :University. ?z a :Department. ?x a :GraduateStudent. ?x :memberOf ?z. ?z :subOrganizationOf ?y. ?x :undergraduateDegreeFrom ?y.} 
 ```
 
 3.
-```turtle 
+```turtle
 SELECT ?x 
 WHERE { ?x a :Publication. ?x :publicationAuthor <http://www.Department0.University0.edu/AssistantProfessor0> . } 
 ```
 
 4.
-```turtle 
+```turtle
 SELECT ?x ?y1 ?y2 ?y3 
 WHERE {?x a :Professor. ?x :worksFor <http://www.Department0.University0.edu>. } 
 ```
 
 5.
-```turtle 
+```turtle
 SELECT ?x 
 WHERE { ?x a :Person. ?x :memberOf <http://www.Department0.University0.edu> . } 
 ```
