@@ -180,7 +180,7 @@ The following summarizes the data resulting from this experiment.
 ! U-4
 ! U-5
 |-
-| R1
+| r1
 | 3
 | 108
 | 17
@@ -201,7 +201,7 @@ The following summarizes the data resulting from this experiment.
 | 9212
 | 9870
 |-
-| R'1
+| r'1
 | 1
 | 10
 | 1
@@ -222,7 +222,7 @@ The following summarizes the data resulting from this experiment.
 | 208
 | 52
 |-
-| R2
+| r2
 | 1
 | 4
 | 1
@@ -243,7 +243,7 @@ The following summarizes the data resulting from this experiment.
 | 2
 | 10
 |-
-| R'2
+| r'2
 | 1
 | 4
 | 1
