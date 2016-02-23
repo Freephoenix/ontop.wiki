@@ -1,7 +1,7 @@
 
 __TOC__
 
-'''Note for ISWC reviewers:''' We have just released a preview of the reasoner that implements the semantic index technique. You can find [http://obda.inf.unibz.it/protege-plugin/ it in this link]. You will also be able to test the performance of the queries using the LUBM-5 universities we prepared [[UniversityBenchmarkTutorial_Classical| here]].
+'''Note for ISWC reviewers:''' We have just released a preview of the reasoner that implements the semantic index technique. You can find [https://sourceforge.net/projects/ontop4obda/files/ it in this link]. You will also be able to test the performance of the queries using the LUBM-5 universities we prepared [[UniversityBenchmarkTutorial_Classical| here]].
 
 == Semantic Index LUBM experimentation ==
 
