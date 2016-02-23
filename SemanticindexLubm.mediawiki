@@ -1,7 +1,7 @@
 
 __TOC__
 
-'''Note for ISWC reviewers''': We have just released a preview of the reasoner that implements the semantic index technique. You can find [http://obda.inf.unibz.it/protege-plugin/ it in this link]. You will also be able to test the performance of the queries using the LUBM-5 universities we prepared [[UniversityBenchmarkTutorial_Classical| here]].
+'''Note for ISWC reviewers:''' We have just released a preview of the reasoner that implements the semantic index technique. You can find [http://obda.inf.unibz.it/protege-plugin/ it in this link]. You will also be able to test the performance of the queries using the LUBM-5 universities we prepared [[UniversityBenchmarkTutorial_Classical| here]].
 
 == Semantic Index LUBM experimentation ==
 
@@ -20,33 +20,114 @@ We used two sets of queries.
 We used the original queries from the LUBM benchmark and can be found [http://swat.cse.lehigh.edu/projects/lubm/query.htm here]. The original queries are expressed in a KIF-like language. Now we present the queries expressed as CQs and SPARQL queries, valid syntaxes for the reasoner we used (Quest).
 
 Note that Quest query syntax is aware of namespaces declared in a SPARQL preamble. In all these queries the following preamble is attached
-<pre>
+
+```turtle
 PREFIX : <http://www.lehigh.edu/~zhp2/2004/0401/univ-bench.owl#>
-PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
-</pre>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+```
 
 Original queries from LUBM:
-#<tt> SELECT ?x WHERE { ?x a :GraduateStudent. ?x :takesCourse <http://www.Department0.University0.edu/GraduateCourse0> .} </tt>
-2. <tt> SELECT ?x ?y WHERE { ?y a :University. ?z a :Department. ?x a :GraduateStudent. ?x :memberOf ?z. ?z :subOrganizationOf ?y. ?x :undergraduateDegreeFrom ?y.} </tt>
-3. <tt> SELECT ?x WHERE { ?x a :Publication. ?x :publicationAuthor <http://www.Department0.University0.edu/AssistantProfessor0> . } </tt> 
-4. <tt> SELECT ?x ?y1 ?y2 ?y3 WHERE {?x a :Professor. ?x :worksFor <http://www.Department0.University0.edu>. } </tt>
-5. <tt> SELECT ?x WHERE { ?x a :Person. ?x :memberOf <http://www.Department0.University0.edu> . } </tt>
-6. <tt> SELECT ?x WHERE { ?x a :Student . } </tt>
-7. <tt> SELECT ?x ?y WHERE { ?x a :Student. ?y a :Course. <http://www.Department0.University0.edu/AssociateProfessor0> :teacherOf ?y. ?x :takesCourse ?y } </tt>
-8. <tt> SELECT ?x ?y ?z WHERE { ?x a :Student. ?y a :Department. ?x :memberOf ?y. ?y :subOrganizationOf <http://www.University0.edu> . ?x :emailAddress ?z . } </tt>
-9. <tt> SELECT ?x ?y ?z WHERE { ?x a :Student. ?y a :Faculty . ?z a :Course. ?x :advisor ?y. ?x :takesCourse ?z. ?y :teacherOf ?z . } </tt>
-10. <tt> SELECT ?x WHERE { ?x a :Student . ?x :takesCourse <http://www.Department0.University0.edu/GraduateCourse0> } </tt>
-11. <tt> SELECT ?x WHERE { ?x a :ResearchGroup . ?x :subOrganizationOf <http://www.University0.edu> } </tt>
-12. <tt> SELECT ?x ?y WHERE {?x a :Chair . ?y a :Department . ?x :worksFor ?y . ?y :subOrganizationOf <http://www.University0.edu> } </tt>
-13. <tt> SELECT ?x WHERE {?x a :Person . <http://www.University0.edu> :hasAlumnus ?x} </tt>
-14. <tt> SELECT ?x WHERE {?x a :UndergraduateStudent} </tt>  
+
+1.
+```turtle 
+SELECT ?x 
+WHERE { ?x a :GraduateStudent. 
+?x :takesCourse <http://www.Department0.University0.edu/GraduateCourse0> .}
+```
+
+2.
+```turtle 
+SELECT ?x ?y 
+WHERE { ?y a :University. ?z a :Department. ?x a :GraduateStudent. ?x :memberOf ?z. ?z :subOrganizationOf ?y. ?x :undergraduateDegreeFrom ?y.} 
+```
+
+3.
+```turtle 
+SELECT ?x 
+WHERE { ?x a :Publication. ?x :publicationAuthor <http://www.Department0.University0.edu/AssistantProfessor0> . } 
+```
+
+4.
+```turtle 
+SELECT ?x ?y1 ?y2 ?y3 
+WHERE {?x a :Professor. ?x :worksFor <http://www.Department0.University0.edu>. } 
+```
+
+5.
+```turtle 
+SELECT ?x 
+WHERE { ?x a :Person. ?x :memberOf <http://www.Department0.University0.edu> . } 
+```
+
+6.
+```turtle
+SELECT ?x WHERE { ?x a :Student . }  
+```
+
+7.
+```turtle
+SELECT ?x ?y 
+WHERE { ?x a :Student. ?y a :Course. <http://www.Department0.University0.edu/AssociateProfessor0> :teacherOf ?y. ?x :takesCourse ?y }  
+```
+8.
+```turtle
+SELECT ?x ?y ?z 
+WHERE { ?x a :Student. ?y a :Department. ?x :memberOf ?y. ?y :subOrganizationOf <http://www.University0.edu> . ?x :emailAddress ?z . }  
+```
+9.
+```turtle
+SELECT ?x ?y ?z 
+WHERE { ?x a :Student. ?y a :Faculty . ?z a :Course. ?x :advisor ?y. ?x :takesCourse ?z. ?y :teacherOf ?z . }  
+```
+10.
+```turtle
+SELECT ?x 
+WHERE { ?x a :Student . ?x :takesCourse <http://www.Department0.University0.edu/GraduateCourse0> }  
+```
+11.
+```turtle
+SELECT ?x 
+WHERE { ?x a :ResearchGroup . ?x :subOrganizationOf <http://www.University0.edu> }  
+```
+12.
+```turtle
+SELECT ?x ?y 
+WHERE {?x a :Chair . ?y a :Department . ?x :worksFor ?y . ?y :subOrganizationOf <http://www.University0.edu> }  
+```
+13.
+```turtle
+SELECT ?x 
+WHERE {?x a :Person . <http://www.University0.edu> :hasAlumnus ?x}  
+```
+14.
+```turtle
+SELECT ?x WHERE {?x a :UndergraduateStudent}  
+```
 
 We also used the following queries from papers about reformulation techniques (tagged U-X). These queries are more general and less selective. They where created by the authors of papers about reformulations from 2009 and 2010 to show the improvement of their techniques. The difficulty of these queries mainly resides in reasoning with respect to qualified existentials. The queries:
-#U-1. <tt> SELECT ?x WHERE { ?x :worksFor ?y. ?y :affiliatedOrganizationOf ?z} </tt>
-2. U-2. <tt> SELECT ?x ?y WHERE { ?x a :Person. ?x :teacherOf ?y . ?y a :Course } </tt>
-3. U-3. <tt> SELECT ?x ?y ?z WHERE { ?x a :Student. ?x :advisor ?y . ?y a :Faculty. ?x :takesCourse ?z. ?y :teacherOf ?z. ?z a :Course } </tt>
-4. U-4. <tt> SELECT ?x ?y WHERE { ?x a :Person. ?x :worksFor ?y. ?y a :Organization } </tt>
-5. U-5. <tt> SELECT ?x WHERE { ?x a :Person. ?x :worksFor ?y. ?y a :University. ?y :hasAlumnus ?x } </tt>
+
+U-1.
+```turtle
+SELECT ?x WHERE { ?x :worksFor ?y. ?y :affiliatedOrganizationOf ?z}
+```
+U-2.
+```turtle
+SELECT ?x ?y WHERE { ?x a :Person. ?x :teacherOf ?y . ?y a :Course }
+```
+U-3.
+```turtle
+SELECT ?x ?y ?z 
+WHERE { ?x a :Student. ?x :advisor ?y . ?y a :Faculty. ?x :takesCourse ?z. ?y :teacherOf ?z. ?z a :Course }
+```
+U-4.
+```turtle
+SELECT ?x ?y 
+WHERE { ?x a :Person. ?x :worksFor ?y. ?y a :Organization }
+```
+U-5.
+```turtle
+SELECT ?x WHERE { ?x a :Person. ?x :worksFor ?y. ?y a :University. ?y :hasAlumnus ?x }
+```
 
 '''Note:''' Query 3 had a typo w.r.t. to the vocabulary of LUBM. Instead of :Faculty, the query used :FacultyStaff, here this has been fixed.
 
@@ -67,214 +148,185 @@ The following summarizes the data resulting from this experiment.
 '''Columns descriptions''': Each column contains the metrics for a single query identified by the value of the first row.
 
 '''Row descriptions''':
- '''r<sub>1</sub> and r'<sub>1</sub>''':: 
-   Number of UCQs produced by the reasoner quest using the original TBox and the optimized Tbox w.r.t. dependencies induced by the Semantic Index.
- '''r<sub>2</sub> and r'<sub>2</sub>''':: 
-   Number of UCQs produced by Quest after optimizing the initial reformulations with respect to conjunctive query containment.
- '''t''' and '''t' ''':: 
-   Time in milliseconds required for Quest to produce the optimal reformulation with respect to homomorphism-based query containment.
- '''r'<sub>3</sub>''':: 
-   Number of UCQs resulting from cleaning the reformulations produced with the optimal TBox by means of the set of dependencies Sigma induced by the semantic index. This step was done manually since Quest doesn't implement CQC w.r.t. to dependencies at the moment.
 
-{| border=1 class="simple"
-! 
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!
-!colspan=2|= Queries =
-|- 
-| = Metric =
-| =  1  =
-| =  2  =
-| =  3  =
-| =  4  =
-| =  5  =
-| =  6  =
-| =  7  =
-| =  8  =
-| =  9  =
-| =  10  =
-| =  11  =
-| =  12  =
-| =  13  =
-| =  14  =
-| =   U-1   =
-| =   U-2   =
-| =   U-3   =
-| =   U-4   =
-| =   U-5 =
-| =
-|- 
-| = '''r<sub>1</sub>''' =
-|   3  
-|   108  
-|   17  
-|   63  
-|   423  
-|   3  
-|   72  
-|   54  
-|   936  
-|   9  
-|   3  
-|   14  
-|   235  
-|   1  
-|   7  
-|   376  
-|   858  
-|   9212  
-| colspan=2|  9870    
-|- 
-| = '''r'<sub>1</sub>''' =
-|   1  
-|   10  
-|   1  
-|   1  
-|   130  
-|   1  
-|   1  
-|   5  
-|   1  
-|   1  
-|   1  
-|   1  
-|   25  
-|   1  
-|   1  
-|   26  
-|   1  
-|   208  
-| colspan=2|  52  
-|- 
-| = '''r<sub>2</sub>''' =
-|   1  
-|   4  
-|   1  
-|   18  
-|   4  
-|   3  
-|   3  
-|   12  
-|   3  
-|   3  
-|   2  
-|   2  
-|   5  
-|   1  
-|   2  
-|   1  
-|   3  
-|   2  
-| colspan=2|  10  
-|- 
-| = '''r'<sub>2</sub>''' =
-|   1  
-|   4  
-|   1  
-|   1  
-|   21  
-|   1  
-|   1  
-|   2  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   140  
-| colspan=2|  1   
-|- 
-| = '''t,,''' =
-|   340  
-|   195  
-|   10  
-|   53  
-|   187  
-|   4  
-|   30  
-|   37  
-|   341  
-|   4  
-|   4  
-|   6  
-|   35  
-|   7  
-|   6  
-|   80  
-|   215  
-|   2567  
-| colspan=2|  3646 
-|- 
-| = '''t'''' =
-|   370    
-|   21    
-|    4   
-|    3   
-|   105    
-|     3   
-|   11    
-|   9    
-|    4   
-|    3   
-|    5   
-|    3    
-|    10   
-|    2   
-|    3   
-|   14    
-|    5   
-|    639   
-| colspan=2|  22  
-|- 
-| = '''r'<sub>3</sub>''' =
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-|   1  
-| colspan=2|  1 
+'''r1 and r'1''': Number of UCQs produced by the reasoner quest using the original TBox and the optimized Tbox w.r.t. dependencies induced by the Semantic Index.
+
+'''r2 and r'2''': Number of UCQs produced by Quest after optimizing the initial reformulations with respect to conjunctive query containment.
+
+'''t and t' ''': Time in milliseconds required for Quest to produce the optimal reformulation with respect to homomorphism-based query containment.
+
+'''r'3''': Number of UCQs resulting from cleaning the reformulations produced with the optimal TBox by means of the set of dependencies Sigma induced by the semantic index. This step was done manually since Quest doesn't implement CQC w.r.t. to dependencies at the moment.
+
+
+{| class="wikitable"
+! Metrix
+! 1
+! 2
+! 3
+! 4
+! 5
+! 6
+! 7
+! 8
+! 8
+! 10
+! 11
+! 12
+! 13
+! 14
+! U-1
+! U-2
+! U-3
+! U-4
+! U-5
+|-
+| R1
+| 3
+| 108
+| 17
+| 63
+| 423
+| 3
+| 72
+| 54
+| 936
+| 9
+| 3
+| 14
+| 235
+| 1
+| 7
+| 376
+| 858
+| 9212
+| 9870
+|-
+| R'1
+| 1
+| 10
+| 1
+| 1
+| 130
+| 1
+| 1
+| 5
+| 1
+| 1
+| 1
+| 1
+| 25
+| 1
+| 1
+| 26
+| 1
+| 208
+| 52
+|-
+| R2
+| 1
+| 4
+| 1
+| 18
+| 4
+| 3
+| 3
+| 12
+| 3
+| 3
+| 2
+| 2
+| 5
+| 1
+| 2
+| 1
+| 3
+| 2
+| 10
+|-
+| R'2
+| 1
+| 4
+| 1
+| 1
+| 21
+| 1
+| 1
+| 2
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 140
+| 1
+|-
+| t
+| 340
+| 195
+| 10
+| 53
+| 187
+| 4
+| 30
+| 37
+| 341
+| 4
+| 4
+| 6
+| 35
+| 7
+| 6
+| 80
+| 215
+| 2567
+| 3646
+|-
+| t'
+| 370
+| 21
+| 4
+| 3
+| 105
+| 3
+| 11
+| 9
+| 4
+| 3
+| 5
+| 3
+| 10
+| 2
+| 3
+| 14
+| 5
+| 639
+| 22
+|-
+| r'3
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
+| 1
 |}
-
-
-
-The following pages contain the raw data used to obtain the following files:
-#[attachment:final-log-T.log] The full log file produced by Quest for the production of the reformulations of all queries using the original TBox.
-2. [attachment:final-log-T-sigma.log] The full log produced by Quest for the production of the reformulations and SQL queries using the optimized TBox and the mappings generated by the semantic index.
-
-
 
 === The DAG, Indexes and Ranges of the Semantic Index for LUBM ===
 
@@ -288,6 +340,8 @@ The following are the images of the DAGs used for computing the indexes and rang
 '''The Role hierarchy:'''
 [[attachments/SemanticindexLubm/simpleisaRoles.png]]
 
+
+
 === Reproducing the test ===
 
 
@@ -298,11 +352,11 @@ To produce the rewriting for all 19 queries in classic reformulation do:
 java -Xmx1024M -cp quest-iswc.jar:. it.unibz.krdb.obda.LUBM.LUBMExecutionHelper rewrite classic univ-bench-dllitea.owl univ-bench-dllitea.obda 
 </pre>
 
-'''NOTE TO WINDOWS USERS''': If you use windows use you must use the semicolon as classpath separator. That is, you will need to modify the commands shown here to use <tt>-cp quest-iswc.jar;.</tt> instead of <tt>-cp quest-iswc.jar:.</tt>.
+```NOTE TO WINDOWS USERS```: If you use windows use you must use the semicolon as classpath separator. That is, you will need to modify the commands shown here to use <tt>-cp quest-iswc.jar;.</tt> instead of <tt>-cp quest-iswc.jar:.</tt>.
 
 This will read the ontology from univ-bench-dllitea.owl and setup Quest. Once this is done, it will read all the SPARQL queries in univ-bench.dllitea.obda (the 19 queries of this test) and request the reformulation for each of them. You will be able to see the log printed during this process. There you will find all the relevant information.
 
-To request Quest to produce the Log for the reformulations using '''semantic index mode''' call:
+To request Quest to produce the Log for the reformulations using ```semantic index mode``` call:
 <pre>
 java -Xmx1024M -cp quest-iswc.jar:. it.unibz.krdb.obda.LUBM.LUBMExecutionHelper rewrite semindex univ-bench-dllitea.owl univ-bench-dllitea.obda 
 </pre>
@@ -362,8 +416,3 @@ q(x, y) :- University(y), Department(z), GraduateStudent(x), member(z, x), subOr
 
 *Sergejs Pugacs
 *[http://www.inf.unibz.it/~rodriguez Mariano Rodriguez Muro]
- 
-
-
-
-{{TracNotice|{{PAGENAME}}}}
