@@ -69,3 +69,11 @@ SELECT "column" FROM table WHERE foo = "bar"
 </pre>
 #ANSI_QUOTES disabled : The query will select the string literal "column" where column foo is equal to string "bar"
 #ANSI_QUOTES enabled : The query will select the column column where column foo is equal to column bar
+Execute
+<pre>
+SET sql_mode = 'ANSI_QUOTES';
+</pre>
+or modify the jdbc url to:
+<pre>
+jdbc:mysql://myserver:port/mydatabase?sessionVariables=sql_mode='ANSI'
+</pre>
