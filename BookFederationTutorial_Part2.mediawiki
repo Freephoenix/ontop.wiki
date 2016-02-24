@@ -4,7 +4,7 @@ __TOC__
 
 This tutorial continues the [[BookFederationTutorial| first part]] of the two series of BookFederation tutorial. Previously, we have shown you how to integrate two databases and create a virtual database (VDB) and make it cooperate with the OBDA plugin. In this tutorial, we are going to extend the VDB by adding another data source coming from a text file. We are going to add prices to the books that are sold by the store. And the price list is saved in a CSV file as an external source.
 
-Before we start, [https://babbage.inf.unibz.it/trac/obdapublic/attachment/wiki/BookFederationTutorial_Part2/bookprices.csv download] the text file for this tutorial and save it to your file system (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). It is important to create a new folder to keep the text file. And indeed, you may have more than one files there. However, all the text files must have the same columns structure in one directory.
+Before we start, [https://raw.githubusercontent.com/wiki/ontop/ontop/attachments/BookFederationTutorial_Part2/bookprices.csv download] the text file for this tutorial and save it to your file system (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). It is important to create a new folder to keep the text file. And indeed, you may have more than one files there. However, all the text files must have the same columns structure in one directory.
 
 === Create Relational Metadata Model ===
 
