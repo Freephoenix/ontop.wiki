@@ -25,7 +25,9 @@ These steps will show you how to create a metadata model for the text file using
 #Select "bookprices.xmi" in the Model Explorer.
 # Do a right click and then select <tt>Modelling > Set Connection Profile</tt>.
 # Select **New...**.
- [[attachments/BookFederationTutorial_Part2/teiid-flat-file.png| 400px)]]
+
+[[attachments/BookFederationTutorial_Part2/teiid-flat-file.png| 400px)]]
+
 # Select "Flat File Data Source" and type "bookprices" in the Name field.
 # Locate the directory of the text file (e.g., <tt>JBOSS_PATH/server/default/data/teiid/bookprices/</tt>). Select '''Finish'''  to go back to the parent window.
 # Select '''OK'''  to close the window.
