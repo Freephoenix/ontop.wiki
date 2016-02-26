@@ -16,7 +16,7 @@ OWL 2 QL supports the following axioms, constrained so as to be compliant with t
 *symmetric properties (<tt>SymmetricObjectProperty</tt>)
 *<tt>DifferentIndividuals</tt>
 
-These restrictions will remove them very soon.
+These restrictions will removed very soon.
 
 === RDFS ===
 
