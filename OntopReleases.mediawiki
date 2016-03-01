@@ -6,6 +6,7 @@ __TOC__
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
 ** Fix an issue in protege when renaming data source. 
+** Fix error messages in protege mapping assistant panel
 
 <a name="v1.17.1"></a>
 === February 16, 2016 ::  Version 1.17.1 ===
