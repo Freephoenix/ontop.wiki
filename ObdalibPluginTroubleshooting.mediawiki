@@ -52,7 +52,7 @@ More information about [http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictio
 
 In Windows 7 and Windows Vista it is necessary to '''start protege in Administrator mode''' otherwise sometimes you won't be able to save OBDA files. To do this, right click on the start script and do ''start with administrator privileges'' 
 
-
+== Database ==
 ==== Casing problems with SQL identifiers ====
 If you experience the following error message: "Error in identifying column name",
 it may be due to casing problems with the SQL identifiers used in your mappings.
@@ -76,4 +76,17 @@ SET sql_mode = 'ANSI_QUOTES';
 or modify the jdbc url to:
 <pre>
 jdbc:mysql://myserver:port/mydatabase?sessionVariables=sql_mode='ANSI'
+</pre>
+
+== Command line interface ==
+
+==== ERROR reading .obda file with special characters ====
+Ontop CLI version could fail to load the mapping when special characters are present. 
+
+This happens when the locale encoding is different from the file encoding. 
+You can solve the issue adding a command line parameter to the "ontop.bat" or "ontop" file,  enabling your file encoding format (-Dfile.encoding=EncodingFormat) . 
+
+Add for example the "-Dfile.encoding=UTF-8" parameter to the "ontop.bat" file as : 
+<pre>
+%JAVA% -cp "%CLASSPATH%" -Dlogback.configurationFile="%ONTOP_HOME%\log\logback.xml" -Djava.ext.dirs="%EXT_DIRS%" -Dfile.encoding=EncodingFormat org.semanticweb.ontop.cli.Ontop %*
 </pre>
