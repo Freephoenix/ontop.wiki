@@ -50,7 +50,7 @@ More information about [http://dev.mysql.com/doc/refman/5.5/en/cursor-restrictio
 
 ==== Cannot save OBDA file in Windows 7/Vista ====
 
-In Windows 7 and Windows Vista it is necessary to '''start protege in Administrator mode''' otherwise sometimes you won't be able to save OBDA files. To do this, right click on the start script and do ''start with administrator privileges'' 
+In Windows 7 and Windows Vista it could be necessary to '''start protege in Administrator mode''' otherwise sometimes you won't be able to save OBDA files. To do this, right click on the start script and do ''start with administrator privileges'' 
 
 == Database ==
 ==== Casing problems with SQL identifiers ====
