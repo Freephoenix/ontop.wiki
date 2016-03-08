@@ -19,10 +19,17 @@ Many thanks to Rebeca Barros for sharing this latest config!
 
 Step 1: Install the Teiid designer
 -----------------------------------
- - Open Eclipse
- - Go to *Help/Install new software...*
- - Add this repository http://download.jboss.org/jbosstools/updates/release/luna/integration-stack/
- - Install *JBoss Data Virtualization Development* packages
+- Open Eclipse (Luna)
+- Launch the Help > Install New Software action
+- Add the following update site URLs but DO NOT install them. Various dependent plugins required for Teiid Designer will be installed as needed. Make sure “Contact all update sites during install to find required software” is checked.  
+   - http://download.jboss.org/jbosstools/targetplatforms/jbosstoolstarget/luna/  
+   - http://download.jboss.org/jbosstools/updates/stable/luna/  
+   - http://download.jboss.org/jbosstools/updates/stable/luna/integration-stack/  
+- Install Teiid Designer 9.2 via update site:  
+   - http://download.jboss.org/jbosstools/updates/release/luna/integration-stack/teiiddesigner/9.2.0.Final/
+- Install *JBoss Data Virtualization Development* packages
+- Continue through restarting Eclipse
+
 
 
 Step 2: Set up the JBoss application server with Teiid support
