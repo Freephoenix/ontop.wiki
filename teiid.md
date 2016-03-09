@@ -9,13 +9,14 @@ Teiid can thus be used to federate heterogeneous RDBMS behind one JDBC interface
 
 
 To install it, in December 2015, you need to download the following components:
-  - *Application server:* JBOSS EAP 6.4 http://www.jboss.org/products/eap/download/ (you may need to register as a developer before downloading it).
-  - *Teiid library:* Teiid runtime http://teiid.jboss.org/downloads/ (8.11).
+  - *Application server with Teiid Runtime:* 8.12.4 With EAP http://teiid.jboss.org/downloads/ (you may need to register as a developer before downloading it).
   - Teiid Designer: 9.2.0 
   - *IDE*: Eclipse Luna
   - Java 1.8
 
 Many thanks to Rebeca Barros for sharing this latest config!
+
+**Note:** Teiid Designer version 9.2.0 is compatibly with only Eclipse Luna(4.4) and Teiid Runtime 8.12.4.
 
 Step 1: Install the Teiid designer
 -----------------------------------
@@ -35,9 +36,7 @@ Step 1: Install the Teiid designer
 Step 2: Set up the JBoss application server with Teiid support
 ---------------------------------------------------------------
 
- - Download and unzip JBoss EAP
- - Download and unzip the Teiid runtime
- - Copy all the files at the root of the Teiid repository into the directory *jboss-eap-6.4*: `cp -R YOUR_TEIID_DIR/* YOUR_JBOSS_DIR/ `
+ - Download and unzip JBoss EAP with Teiid Runtime
  - Create an admin user: `$YOUR_JBOSS_DIR/bin/add-user.sh`
     - Type: management user
     - Realm: ManagementRealm
