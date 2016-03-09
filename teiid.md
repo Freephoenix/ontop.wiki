@@ -14,8 +14,6 @@ To install it, in March 2016, you need to download the following components:
   - *IDE*: Eclipse Luna
   - Java 1.8
 
-Many thanks to Rebeca Barros for sharing this latest config!
-
 **Note:** Teiid Designer version 9.2.0 is compatibly with only Eclipse Luna(4.4) and Teiid Runtime 8.12.4.
 
 Step 1: Install the Teiid designer
