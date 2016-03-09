@@ -4,7 +4,7 @@ __TOC__
 
 In this tutorial, we are going to introduce data federation over multiple and possibly different data sources. Data federation technology provides an organization with the ability to aggregate data from disparate sources into a virtual database where it can be used for more comprehensive analysis. The tool we are going to use is called [http://www.jboss.org/teiid Teiid] from JBoss community.
 
-Before we start, follow [[teiid| these instructions]] first to have Teiid ready in your machine. In addition, you should already have the '''Books'''  and '''BookStores'''  databases installed. If you haven't installed them, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation. 
+Before we start, follow [[teiid| these instructions]] first to have Teiid ready in your machine. In addition, you should already have the '''Books'''  and '''BookStores'''  databases installed in PostgreSQL or H2. If you haven't installed them, see [[InstallingTutorialDatabases| Installing the Tutorial Databases]] and return here when you've completed the installation. 
 
 === System Setup ===
 
@@ -16,7 +16,7 @@ These steps will show you how to create a metadata model for our sample database
 #Select <tt>File > Import...</tt> from the menu bar.
 #Select <tt>Teiid Designer > JDBC Database</tt> in the Import window.
 #Create a new Connection Profile by selecting <tt>New...</tt>.
-#Choose '''PostgreSQL''' as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field. <p> <blockquote>''' '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases. '''</blockquote></p>
+#Choose '''PostgreSQL''' (or H2) as the "Connection Profile Types" and type the value <tt>books</tt> in the "Name" field. <p> <blockquote>''' '''IMPORTANT:''' The input "Name" field in the Connection Profile MUST follow the target database name. The reason is because the value will become the namespace for each table across different databases. '''</blockquote></p>
 #Select the JDBC driver for PostgreSQL from the selector field. You may add the driver JAR from the external directory. 
 #Fill in all the connection parameters according to your settings. Perform test connection to ensure the parameters are typed correctly. Select "Finish".
 #:
