@@ -8,7 +8,7 @@ According to its website, http://teiid.jboss.org/,
 Teiid can thus be used to federate heterogeneous RDBMS behind one JDBC interface. This is its most common usage with Ontop.
 
 
-To install it, in December 2015, you need to download the following components:
+To install it, in March 2016, you need to download the following components:
   - *Application server with Teiid Runtime:* 8.12.4 With EAP http://teiid.jboss.org/downloads/ (you may need to register as a developer before downloading it).
   - Teiid Designer: 9.2.0 
   - *IDE*: Eclipse Luna
