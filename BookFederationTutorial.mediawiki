@@ -157,7 +157,7 @@ Download these resources for the tutorial:
 #* JDBC Driver: "org.teiid.jdbc.TeiidDriver"
 
 You might need to setup Teiid JDBC driver in the Protégé preferences:
-#Download the JDBC driver.
+#Download the JDBC driver (please make sure to have the JDBC driver corresponding to your Teiid version).
 #Select "File > Preferences..." in Protégé main menu and go to "JDBC Drivers" tab. Select "Add" 
 #Fill the parameters as follow:
 #* Description: "Teiid Driver"
