@@ -72,6 +72,12 @@ You can perform data preview through your metadata models without creating VDBs.
 
 There might be a deployment issue when you try to preview data for other different databases. To solve it, you have to delete all the deployment files in the <tt>JBOSS_HOME/standalone/data/teiid-data/</tt> folder, i.e., all files begin with <tt>PREVIEW_</tt> prefix. This action will force Designer to redeploy the files and redo the connection to the new database.
 
+'''Note:''' If you are using h2 database, h2 JDBC connector might not be deployed to JBOSS Server automatically. If you get the following exception, you should deploy the connector using JBOSS administration console. 
+
+<pre>
+org.teiid.runtime.client.TeiidClientException: java.lang.RuntimeException: Remote org.teiid.core.TeiidProcessingException: TEIID30504 books: TEIID11009 java.sql.SQLException: javax.resource.ResourceException: IJ000453: Unable to get managed connection for java:/PREVIEW_a57f3d49-fc50-44c2-a569-945a0d892de2_BookFederation_books
+</pre>
+
 -----
 === Book Federation ===
 
