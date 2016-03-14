@@ -102,5 +102,12 @@ The content of an example configuration file which is set to classic ABox mode i
 ### Configure Ontop from command line
 To configure Ontop preferences user can modify <code>QuestDefault.properties</code> file inside the jar file <code>ontop-reformulation-core-vvv.jar</code> (where vvv is the current version of ontop). This jar file is contained in the <code>lib</code> folder of <code>ontop-distribution</code> . <code>QuestDefault.properties</code> can be found inside the jar in the folder <code>/it/unibz/krdb/obda/owlrefplatform/core/</code>. 
 
+The user can modify the jar directly from command line, this is a way to avoid the null pointer exception:
+move the QuestDefaults.properties inside your file with 
+```jar -uf YOURJAR.jar dir/filetoadd```
+
+For example:
+```jar -uf it.unibz.inf.ontop.protege-1.17.1.jar ./it/unibz/krdb/obda/owlrefplatform/core/QuestDefaults.properties```
+
 For more information about how to change the preferences see the explanation in *Configure Ontop from the Source Code*
  
