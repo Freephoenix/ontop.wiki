@@ -3,6 +3,8 @@
 __TOC__
 <a name="v1.17.2"></a>
 === Next Release ::  Version 1.17.2 ===
+* Protege
+** Change materialization interface 
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
 ** Fix an issue in Protege when renaming data source. 
