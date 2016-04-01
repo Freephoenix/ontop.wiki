@@ -4,7 +4,7 @@ __TOC__
 <a name="v1.17.2"></a>
 === Next Release ::  Version 1.17.2 ===
 * Protege
-** Change materialization interface 
+** Change materialization gui
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
 ** Fix an issue in Protege when renaming data source. 
@@ -13,6 +13,7 @@ __TOC__
 ** Fix internal SQL conversion for Teiid jdbc driver
 ** Fix support of anonymous ontology (issue #101)
 ** Fix warning message in Protege (issue #102)
+** Fix xml uri (issue #104)
 
 <a name="v1.17.1"></a>
 === February 16, 2016 ::  Version 1.17.1 ===
