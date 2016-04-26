@@ -4,7 +4,7 @@ __TOC__
 
 === Description ===
 
-[http://www.w3.org/TR/r2rml/ R2RML] is a WRC recommended RDB-to-RDF mapping language that generates RDF triples from a relational database based on specific mappings.  The mappings are specified in Turtle syntax as we will illustrate below.
+[http://www.w3.org/TR/r2rml/ R2RML] is a W3C recommended RDB-to-RDF mapping language that generates RDF triples from a relational database based on specific mappings.  The mappings are specified in Turtle syntax as we will illustrate below.
 The R2RML mapping is an RDF graph consisting of several rr:TriplesMaps, that specify how to map a logical table in the input relational database into RDF. The logical table can correspond to a table, a view existing in the database, or the result of an SQL query to be executed over the input relational database. Each rr:TriplesMap consists of one rr:SubjectMap and possibly multiple rr:PredicateObjectMaps. Each row in the logical table produces a single subject in the target RDF, which is specied by the rr:SubjectMap. 
 
 [[attachments/ObdalibRdb2rdf/logical-table.png| margin-left=20)]]
