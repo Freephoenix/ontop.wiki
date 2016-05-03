@@ -5,7 +5,7 @@ Using Quest as a SPARQL endpoint requires to webserver to run [http://www.openrd
 == Using the ready to run Jetty package ==
 
 This is by far the easiest way to run a Quest SPARQL endpoint. You will simply need to run the pre-configured [http://jetty.codehaus.org/jetty/ Jetty webserver].
-*Download the ZIP file marked as "ontop-with-jetty" from our [http://sourceforge.net/projects/ontop4obda/files/ Download page]
+*Download the ZIP file marked as "ontop-jetty-bundle-*" from our [http://sourceforge.net/projects/ontop4obda/files/ Download page]
 *Unzip the package into some folder, for example: /usr/jetty
 *Setup the variable JETTY_HOME to point to this folder. In Unix/Mac this can be done using the <tt>export</tt> command, e.g, 
 <pre>
