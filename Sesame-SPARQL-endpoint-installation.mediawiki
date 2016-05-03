@@ -47,7 +47,7 @@ If everything went right, you should see the main page with the list of reposito
 [[attachments/ObdalibQuestSesameInstall/new-repo-menu.png]]
 
 == Installing Quest in an arbitrary Sesame Workbench ==
-This are the instructions to create your own sesame workbench .war files from scratch. Use this if you cannot the pre-packed .war files (for example, because you need a different version of Sesame).
+This are the instructions to create your own sesame workbench .war files from scratch. Use this if you are not satisfied with the pre-packed .war files (for example, because you need a different version of Sesame).
 First, the user should download the Sesame framework package:
 *Download the [http://sourceforge.net/projects/sesame/files/Sesame%202/ Sesame framework].
 *Unzip it to a new folder [Sesame_home].
