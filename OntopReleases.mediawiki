@@ -2,7 +2,7 @@
 
 __TOC__
 <a name="v1.17.2"></a>
-=== Next Release ::  Version 1.17.2 ===
+=== Next Release ::  Version 1.18.0 ===
 * Protege
 ** Change materialization gui
 * Bug Fixes
