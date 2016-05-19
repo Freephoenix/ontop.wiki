@@ -1,19 +1,24 @@
 == Ontop Releases ==
 
 __TOC__
-<a name="v1.17.2"></a>
+<a name="v1.18.0"></a>
 === Next Release ::  Version 1.18.0 ===
 * Protege
 ** Change materialization gui
+* Allow enabling of querying annotation property from ontology
+* Allow enabling of the use of owl:sameAs in mappings
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
 ** Fix an issue in Protege when renaming data source. 
-** Fix error messages in protege mapping assistant panel
+** Fix error messages in protege mapping assistant panel and SPARQL query
 ** Fix issue with multiple schemas (issue #99)
 ** Fix internal SQL conversion for Teiid jdbc driver
 ** Fix support of anonymous ontology (issue #101)
 ** Fix warning message in Protege (issue #102)
 ** Fix xml uri (issue #104)
+** Fix import of additional ontology in Protege (issue #108)
+** Fix querying URI constants (issue #111)
+** Fix error message creating new mapping (issue #120)
 
 <a name="v1.17.1"></a>
 === February 16, 2016 ::  Version 1.17.1 ===
