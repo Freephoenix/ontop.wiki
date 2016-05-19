@@ -5,7 +5,7 @@ __TOC__
 === Next Release ::  Version 1.18.0 ===
 * Protege
 ** Change materialization gui
-* Allow enabling of querying annotation property from ontology
+* Allow enabling of querying annotation property from ontology (issue  #105)
 * Allow enabling of the use of owl:sameAs in mappings
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
@@ -16,8 +16,8 @@ __TOC__
 ** Fix support of anonymous ontology (issue #101)
 ** Fix warning message in Protege (issue #102)
 ** Fix xml uri (issue #104)
-** Fix import of additional ontology in Protege (issue #108)
-
+** Fix r2rml api, error predicateMap with template (issue #107)
+** Fix in Protege import of additional ontology and add classes and properties of imported ontologies at runtime  (issues #106 #108)
 ** Fix querying URI constants (issue #111)
 ** Fix error message creating new mapping (issue #120)
 
