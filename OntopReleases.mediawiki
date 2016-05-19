@@ -17,6 +17,7 @@ __TOC__
 ** Fix warning message in Protege (issue #102)
 ** Fix xml uri (issue #104)
 ** Fix import of additional ontology in Protege (issue #108)
+
 ** Fix querying URI constants (issue #111)
 ** Fix error message creating new mapping (issue #120)
 
