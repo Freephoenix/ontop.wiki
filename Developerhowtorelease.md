@@ -2,8 +2,9 @@
 
 ### Update documents
 
-- `README.md` files in `ontop-protege` and `quest-distribution`
-- `update.properties` file in `ontop-protege`
+- `README.html` in `ontop-protege`. This file will be displayed in the Protege Plugin Update window.
+- `README.md` in `quest-distribution`. This file will be uploaded to SourceForge
+- `update.properties` file in `ontop-protege`. This is the configuration file for Protege plugin Auto Update
 
 ###  Create a git branch for release
 
