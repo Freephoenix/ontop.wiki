@@ -7,6 +7,7 @@ __TOC__
 ** Change materialization gui
 * Allow enabling of querying annotation property from ontology (issue  #105)
 * Allow enabling of the use of owl:sameAs in mappings
+* Renamed packages API
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
 ** Fix an issue in Protege when renaming data source. 
