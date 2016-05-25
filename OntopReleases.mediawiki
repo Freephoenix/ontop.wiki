@@ -5,6 +5,7 @@ __TOC__
 === Next Release ::  Version 1.18.0 ===
 * Protege
 ** Change materialization gui
+** Upgrade to Protege 5.0.0
 * Allow enabling of querying annotation property from ontology (issue  #105)
 * Allow enabling of the use of owl:sameAs in mappings
 * Renamed packages API
