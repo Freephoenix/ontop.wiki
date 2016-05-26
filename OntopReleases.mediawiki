@@ -6,8 +6,8 @@ __TOC__
 * Protege
 ** Redesigned materialization gui
 ** Upgrade to Protege 5.0.0
-* Support of querying annotation property from ontology (issue #105) [disabled by default]
-* Support of the use of owl:sameAs in mappings [disabled by default]
+* Support of querying annotation property from ontology (issue #105) (disabled by default)
+* Support of the use of owl:sameAs in mappings (disabled by default)
 * Package names have been unified to it.unibz.inf.ontop
 * Upgrade OWLAPI to v4.2.5
 * Bug Fixes
