@@ -4,11 +4,11 @@ __TOC__
 <a name="v1.18.0"></a>
 === May 26, 2016 ::  Version 1.18.0 ===
 * Protege
-** Change materialization gui
+** Redesigned materialization gui
 ** Upgrade to Protege 5.0.0
-* Allow enabling of querying annotation property from ontology (issue  #105)
-* Allow enabling of the use of owl:sameAs in mappings
-* Renamed packages API
+* Support of querying annotation property from ontology (issue #105) [disabled by default]
+* Support of the use of owl:sameAs in mappings [disabled by default]
+* Package names have been unified to it.unibz.inf.ontop
 * Upgrade OWLAPI to v4.2.5
 * Bug Fixes
 ** Fix obda-to-r2rml convert for template like &lt;{uri}&gt; (issue #97)
