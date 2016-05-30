@@ -39,7 +39,7 @@ Users may :
 
 * enable/disable the reasoning step to gain better performance in special case, e.g., when querying RDF data.
 * enable/disable querying annotation property present in the ontology.
-* enable/disable reasoning with owl:sameAs from mappings
+* enable/disable reasoning with  [[owl:sameAs from mappings |https://github.com/ontop/ontop-examples/tree/master/iswc-crosslinked ]] .
 
 ==== Data Configuration ====
 
