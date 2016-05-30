@@ -6,7 +6,7 @@ The ontop Mappings tab is the main tab in [[ontopProUserManual| -ontopPro-]] and
 
 The Datasource Manager is the first sub-tab of the '''ontop Mappings''' tab. Using this tab you will be able to manage data source declarations. 
 
-[[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=540px]] 
+[[attachments/ontopProUserManual/ontop-tab-datasource-manager-updated.png | width=620px]] 
 
 Your OBDA model will consist of one or more [[ontopOBDAModel#Data_source| data source declarations]]. All sources must be JDBC data sources and you must provide the usual JDBC connection parameters for them: 
 
@@ -15,7 +15,9 @@ Your OBDA model will consist of one or more [[ontopOBDAModel#Data_source| data s
 * The database password, and 
 * The JDBC driver.
 
-Making a data source declaration requires you to click the "Create New..." button and enter the parameters. Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
+In version previous to version 1.17 making a data source declaration requires you to click the "Create New..." button and enter the parameters. 
+
+Once the information is filled you may use the "Test Connection" button to check that the system can establish a connection to the database. Make sure the connection is correct before querying using Quest.
 
 <blockquote>
 TIP:''' To become familiar with JDBC Drivers or JDBC connections please read the information we have on the [[ObdalibPluginJDBC| JDBC page]].
@@ -30,7 +32,7 @@ TIP:''' You can have access to non-relational data bases, e.g., '''XML, CSV, Exc
 
 The Mapping Manager is where you will spent most time. Using the Mapping manager you can create and manage the [[ontopOBDAModel#Mapping_axioms| mappings axioms]] for your data sources. 
 
-[[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=540px]] 
+[[attachments/ontopProUserManual/ontop-tab-mapping-manager-updated.png | width=540px]] 
 
 
 <blockquote>'''
@@ -43,7 +45,8 @@ All [[ontopOBDAModel#Mapping_axioms| mappings]] are composed by a mappingID, a t
 
 [[attachments/ontopProMappingsTab/mapping-component.png | width=400px]]
 
-To create a new mapping for a data source simply select the data source and click the <code>+ Create</code> button. This will display the following dialog:
+
+To create a new mapping In versions before 1.17 To create a new mapping  for a data source select first the data source, for the current version simply click the <code>+ Create</code> button. This will display the following dialog:
 
 [[attachments/ontopProMappingsTab/modify-mapping.png| width=400px]]
 
@@ -132,7 +135,7 @@ Starting from version 1.7 (Build 2178), -ontopPro- plugin introduces a new mappi
 [[attachments/ObdalibPluginMappingAssistant/mapping-assistant-main-panel.png| width=540px]]
 
 There are four main components in the Mapping Assistant:
-# '''Data source selector''': Use the drop box to choose the data source that you are going to use.
+# '''Data source selector''': Use the drop box to choose the data source that you are going to use (only in versions before 1.17).
 # '''SQL query editor''': Write down the SQL query that is going to be the <tt>source query</tt> in the mapping.
 # '''Data preview''': Review the rows/data coming from the SQL query to assure the correctness of your data linking.
 # '''Data linking panel''': Link the column names to the ontology descriptions and create mappings.
@@ -150,7 +153,7 @@ This guide will show you how to create three mappings for [[BookTutorial| Book T
 
 This section will show you how to create a '''''class mapping''''' and '''''data property mapping'''''.
 
-But before we start, let me introduce some of the features for populating the data set. Point your mouse cursor to '''Data source selector''' and select a data source (see image below). The action will fill up the '''Data Set''' combo box immediately with table names from the data source. 
+But before we start, let me introduce some of the features for populating the data set. If you are using a version fo ontop before 1.17 point your mouse cursor to '''Data source selector''' and select a data source (see image below). The action will fill up the '''Data Set''' combo box immediately with table names from the data source. 
 
 [[attachments/ObdalibPluginMappingAssistant/step1.png| width=540px]]
 
