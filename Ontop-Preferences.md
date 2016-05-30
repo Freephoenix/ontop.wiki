@@ -7,6 +7,10 @@ Go to <code>Launcher -> Preferences -> Quest</code> to configure Ontop preferenc
 
 **Enable Query Rewriting:** This mode indicates if the query should be rewritten w.r.t. the existential axioms in TBox. When enabled, Ontop applies the treewitness rewriting algorithm to handle the unnamed individuals introduced existential axioms.
 
+**Enable Query Ontology Annotations:** This mode can be enabled when the user requires to query the annotation property defined in the ontology. Since it can be expensive it is disabled by default.
+
+**Enable owl:sameAs in mappings:** Allow a special use of owl:sameAs in mappings that needs linked table map to work, see [[iswc-crosslinked |https://github.com/ontop/ontop-examples/tree/master/iswc-crosslinked ]] .
+
 ####Data Configuration
 Ontop presents two kind of data configuration mode: <code>Virtual ABox</code> and <code>Classic ABox</code>. This configuration  defines how data assertions are given to the system.
 
@@ -66,6 +70,10 @@ The content of an example configuration file which is set to classic ABox mode i
 **org.obda.owlreformulationplatform.aboxmode** can be set as <code>virtual</code> or <code>classic</code>. Please look at *"Data Configuration"* section.
 
 **org.obda.owlreformulationplatform.distinctResultSet** can be set as <code>true</code> or <code>false</code>. The default value is false. By setting it as true, select distinct in a SPARQL query is executed removing duplicates from the result set instead of executing SQL queries with distinct. This choice can improve the performance, but can return incorrect results with query using limit or offset.
+
+**org.obda.owlreformulationplatform.queryingAnnotationsInOntology** can be set as <code>true</code> or <code>false</code>. The default value is false. By setting it as true, it is possible to query annotation properties defined in the ontology. This choice can slow down the offline performance, but it allows to retrieve in the results also information about annotation properties defined in the ontology and not only in the mappings.
+
+**org.obda.owlreformulationplatform.sameAs** can be set as <code>true</code> or <code>false</code>. The default value is false. By setting it as true, it is possible to enable owl:sameAs in mapping. See [[iswc-crosslinked |https://github.com/ontop/ontop-examples/tree/master/iswc-crosslinked ]] .
 
 **Virtual ABox Mode**
 
