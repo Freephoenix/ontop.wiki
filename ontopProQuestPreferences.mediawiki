@@ -31,7 +31,7 @@ There is a couple of features that is available in Ontop but not to the other OW
 '''NOTE:''' Any changes in the configuration require you to restart Quest.
 '''</blockquote>
 
-[[attachments/ontopProUserManual/quest-preferences.png| 360px| margin-left=20)]]
+[[attachments/ontopProUserManual/update-quest-preferences.png| 360px| margin-left=20)]]
 
 ==== First Order Reformulation ====
 
