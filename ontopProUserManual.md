@@ -8,7 +8,7 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 
 | [Datasource Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#DatasourceManager) | [Mapping Manager](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingManager) | [Mapping Assistant](https://github.com/ontop/ontop/wiki/ontopProMappingsTab#MappingAssistant) |
 |----------------|-----------------|--------------|
-| [[attachments/ontopProUserManual/ontop-tab-datasource-manager.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-manager.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-assistant.png | width=180px]] |
+| [[attachments/ontopProUserManual/ontop-tab-datasource-manager-updated.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-manager-updated.png | width=180px]] | [[attachments/ontopProUserManual/ontop-tab-mapping-assistant-updated.png | width=180px]] |
 
 * [ontop SPARQL Tab](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab): provides a [query editor](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryEditorInterface) to test an [OBDA model](https://github.com/ontop/ontop/wiki/ontopOBDAModel). [Query manager](https://github.com/ontop/ontop/wiki/ontopProSPARQLTab#QueryManager) allows to save/edit created queries. 
 
