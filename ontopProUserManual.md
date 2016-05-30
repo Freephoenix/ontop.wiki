@@ -19,7 +19,7 @@ The interface of -ontopPro- plugin is provided by means of several graphical ele
 * [Quest Reasoner](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences#StartingSynchronizingStoping_Quest): A submenu in the Reasoner menu that allows to choose the [Quest reasoner](https://github.com/ontop/ontop/wiki/ObdalibQuest).
 * [Quest Preferences](https://github.com/ontop/ontop/wiki/ontopProQuestPreferences): Preferences allow you to customize the settings of the [Quest reasoner](https://github.com/ontop/ontop/wiki/ObdalibQuest). 
 
-[[attachments/ontopProUserManual/quest-preferences.png | width=200px]]
+[[attachments/ontopProUserManual/update-quest-preferences.png | width=200px]]
 
 
 ### Useful Links 
