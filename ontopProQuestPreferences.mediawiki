@@ -1,31 +1,31 @@
 __TOC__
 
-== Using Quest in Protégé 4.x ==
+== Using Ontop in Protégé  ==
 
-'''-ontopPro-''' integrates the Quest OWLAPI 3 reasoner into Protégé 4.x. Quest works in the same way as any OWL reasoners work, however, it provides extra functionalities that makes it an attractive alternative for a wide range of scenarios. 
+'''-ontopPro-''' works in the same way as any OWL reasoners work, however, it provides extra functionalities that makes it an attractive alternative for a wide range of scenarios. 
 
-=== Starting/Synchronizing/Stoping Quest ===
+=== Starting/Synchronizing/Stopping Ontop ===
 
-In order to be enable Quest in Protégé 4.1, you need to ''start'' it first by doing as follows:
+In order to enable Quest in Protégé, you need to ''start'' it first by doing as follows:
 
 #Select the "Reasoner" in the menu bar,
-# Select "Quest x.x (ontop)" as the reasoner,
+# Select "Ontop x.xx.x " as reasoner,
 # And immediately click "Start reasoner"
 
-Once Quest is started you will be able to send SPARQL queries and retrieve the answers. This facility can be found under "OBDA Query" tab.
+Once Quest is started you will be able to send SPARQL queries and retrieve the answers. This facility can be found under "Ontop SPARQL" tab.
 
-Note that '''changes in the mappings or ontology are not detected automatically by Quest'''. If you change any of these, you need to rerun the reasoner by doing '''synchronization''' as follows:
+Note that '''changes in the mappings or ontology are not detected automatically by Ontop'''. If you change any of these, you need to rerun the reasoner by doing '''synchronization''' as follows:
 # Select the "Reasoner" in menu bar,
 # Click on "Synchronize reasoner".
 
-In some cases you may need to stop Quest to restart it. To stop Quest do as follows:
+In some cases you may need to stop Ontop to restart it. To stop Ontop do as follows:
 #Select the "Reasoner" in menu bar,
 # Click on "None"
-# Restart Quest by selecting again "Quest x.x (ontop)" and "Start reasoner".
+# Restart Ontop by selecting again "Ontop x.xx.x" and "Start reasoner".
 
 === Quest Configuration ===
 
-There is a couple of features that is available in Quest but not to the other OWL reasoners. Users can configure some of the features using the preference window: "File" > "Preferences...". In the preference window select "Quest" tab.
+There is a couple of features that is available in Ontop but not to the other OWL reasoners. Users can configure some of the features using the preference window: "File" > "Preferences...". In the preference window select "Quest" tab.
 
 <blockquote>'''
 '''NOTE:''' Any changes in the configuration require you to restart Quest.
@@ -35,7 +35,11 @@ There is a couple of features that is available in Quest but not to the other OW
 
 ==== First Order Reformulation ====
 
-Users may enable/disable the reasoning step to gain better performance in special case, e.g., when querying RDF data.
+Users may : 
+
+* enable/disable the reasoning step to gain better performance in special case, e.g., when querying RDF data.
+* enable/disable querying annotation property present in the ontology.
+* enable/disable reasoning with owl:sameAs from mappings
 
 ==== Data Configuration ====
 
