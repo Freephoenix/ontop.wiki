@@ -48,6 +48,8 @@ $ ./build-release.sh
 * Travis-CI
 * run ontop-test module
 * run protege plugin tests
+* test CLI
+* test Jetty bundle
 
 ### Release
 
