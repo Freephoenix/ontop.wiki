@@ -155,9 +155,9 @@ select distinct ?x ?y where {?x rdf:type :Editor. ?x :name ?y}
 ''In this example case, you we add mappings for the sub-classes of a hierarchy using more constrained SQL queries. ''
 
 We define the requirements for this example case as follows:
-* '''RE-004''': Query for all the titles that all audio books.
-* '''RE-005''': Query for all the names for all authors that are an emerging writer.
-* '''RE-006''': Query for all the dates of publication and edition numbers of books that are special editions.
+* '''RE-004''': Query for all the titles which are audio books.
+* '''RE-005''': Query for all the names for all authors which are an emerging writer.
+* '''RE-006''': Query for all the dates of publication and edition numbers of books which are special editions.
 
 '''Step 1: Analysing the sources and targets'''
 From the ontology we want to map the following entities:
