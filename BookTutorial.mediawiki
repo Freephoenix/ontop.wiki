@@ -156,7 +156,7 @@ select distinct ?x ?y where {?x rdf:type :Editor. ?x :name ?y}
 
 We define the requirements for this example case as follows:
 * '''RE-004''': Query for all the titles which are audio books.
-* '''RE-005''': Query for all the names for all authors which are an emerging writer.
+* '''RE-005''': Query for all the names for all authors which are emerging writers.
 * '''RE-006''': Query for all the dates of publication and edition numbers of books which are special editions.
 
 '''Step 1: Analysing the sources and targets'''
