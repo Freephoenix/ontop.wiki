@@ -36,8 +36,8 @@ You need to copy the corresponding JDBC driver into $JETTY_HOME/lib/ext.
 
 == Installing Quest using the prepacked Sesame Workbench ==
 This are the instructions to setup a Quest SPARQL endpoint in an '''existing Web Server''' such as Apache Tomcat (Version 6 only, version 7 seems to be incompatible with Sesame's workbench) or others. This is the second easiest option to install Quest. We have pre-packed Quest into the WAR files of Sesame 2.6.9 and you will simply need to drop this wars into the webapps folder of your web server as follows:
-*Download [https://sourceforge.net/projects/ontop4obda/files/ontop-1.17.0/ontop-sesame-webapps-1.17.0.zip/download ontop-sesame-webapps-1.17.0.zip] from [https://sourceforge.net/projects/ontop4obda/files/ontop-1.17.0/ SourceForge].
-*Extract openrdf-sesame.war and openrdf-workbench.war from ontop-sesame-webapps-1.17.0.zip
+*Download the latest version of ''ontop-sesame-webapps'' from ontop-x.xx.x/ontop-sesame-webapps-x.xx.x.zip in [https://sourceforge.net/projects/ontop4obda/files/ SourceForge].
+*Extract openrdf-sesame.war and openrdf-workbench.war from ontop-sesame-webapps-x.xx.x.zip
 *Put the two files in your server's ''[Server_Home]/webapps'' folder. You could also use the Tomcat Manager ([http://localhost:8080/manager http://localhost:8080/manager]) to deploy the WAR files.
 *Start the server.
 *Browse to [http://localhost:8080/openrdf-workbench http://localhost:8080/openrdf-workbench].
